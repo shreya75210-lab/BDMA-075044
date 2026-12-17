@@ -30,6 +30,16 @@ The assignment addresses the same two business themes as the reference, with ind
 
 Business definitions, thresholds and limitations are in [Business Problems and Metrics](docs/business_problems_and_metrics.md). Stage-by-stage descriptions are in [Query Pipeline Guide](queries/README.md).
 
+## Verified findings
+
+The three pipelines were executed successfully against MongoDB 7.0 in [GitHub Actions run 50054211501](https://github.com/shreya75210-lab/BDMA-075044/actions/runs/50054211501).
+
+- Overall DNF comparison: 14 eligible constructors; Toro Rosso highest at 23.04% (47/204), Mercedes lowest at 6.05% (31/512).
+- Seasonal DNF comparison: 122 eligible constructor-seasons; highest is Aston Martin 2026 at 47.83% (22/46).
+- Leading-driver concentration: 122 eligible constructor-seasons; Red Bull 2025 has Max Verstappen contributing 389/410 GP points (94.88%). Eight groups have 100% share; read these with absolute team points.
+
+See [the full report](reports/assignment2_report.md), [query summary](outputs/query_summary.json) and [execution transcript](outputs/mongosh_results.txt).
+
 ## Run the assignment
 
 Requirements: Python 3.11+, MongoDB 7.0+, PyMongo and mongosh.
@@ -49,12 +59,12 @@ For MongoDB Compass, select `race_results` and import only the `pipeline` array 
 
 - [Dataset profile and validation](outputs/dataset_profile.json)
 - [MongoDB execution transcript](outputs/mongosh_results.txt)
+- [Compact query summary](outputs/query_summary.json)
+- [Full written report](reports/assignment2_report.md)
 - [Business problems and metrics](docs/business_problems_and_metrics.md)
 - [Findings and interpretation](docs/business_problems.md)
 - [Validation methodology](docs/validation_report.md)
 - [Pipeline stage guide](queries/README.md)
-
-The GitHub Actions workflow runs the dataset checks and all three pipelines against MongoDB 7.0. The committed transcript records the actual returned documents.
 
 ## Key methodological choices
 
