@@ -1,0 +1,16 @@
+{
+  "customers_count": 60,
+  "products_count": 15,
+  "orders_count": 300,
+  "duplicate_customer_ids": 0,
+  "duplicate_product_ids": 0,
+  "duplicate_order_ids": 0,
+  "orders_missing_required_fields": 0,
+  "orders_with_broken_customer_reference": 0,
+  "order_lines_with_broken_product_reference": 0,
+  "invalid_quantities": 0,
+  "invalid_product_prices": 0,
+  "order_total_mismatches": 0,
+  "synthetic_dataset": true,
+  "seed": 75044
+}
