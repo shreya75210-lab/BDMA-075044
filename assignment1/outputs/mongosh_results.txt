@@ -1,0 +1,219 @@
+
+=== COLLECTION COUNTS ===
+{
+  customers: 60,
+  products: 15,
+  orders: 297
+}
+
+=== DUPLICATE KEY CHECKS (empty array means none) ===
+{
+  customer: [],
+  product: [],
+  order: []
+}
+
+=== REQUIRED / DOMAIN CHECKS ===
+{
+  customers_missing_id: 0,
+  orders_missing_required: 0,
+  invalid_product_prices: 0,
+  invalid_line_quantity: 0,
+  invalid_status: 0
+}
+
+=== BROKEN REFERENCES (empty arrays mean none) ===
+{
+  orders_without_customer: [],
+  lines_without_product: []
+}
+
+=== ORDER TOTAL RECONCILIATION ===
+[]
+
+=== BASIC QUERIES ===
+Q1 completed orders: 240
+Q2 recent completed orders:
+[
+  {
+    order_id: 'ORD00054',
+    customer_id: 'CUS0059',
+    ordered_at: '2025-12-25T22:00:00+00:00',
+    order_total: 4261.68
+  },
+  {
+    order_id: 'ORD00123',
+    customer_id: 'CUS0056',
+    ordered_at: '2025-12-25T00:00:00+00:00',
+    order_total: 710.85
+  },
+  {
+    order_id: 'ORD00015',
+    customer_id: 'CUS0046',
+    ordered_at: '2025-12-23T15:00:00+00:00',
+    order_total: 598.44
+  },
+  {
+    order_id: 'ORD00288',
+    customer_id: 'CUS0017',
+    ordered_at: '2025-12-20T14:00:00+00:00',
+    order_total: 5130.98
+  },
+  {
+    order_id: 'ORD00174',
+    customer_id: 'CUS0008',
+    ordered_at: '2025-12-19T13:00:00+00:00',
+    order_total: 5196.14
+  }
+]
+Q3 five highest completed orders:
+[
+  {
+    order_id: 'ORD00238',
+    channel: 'Mobile App',
+    order_total: 10387.63
+  },
+  {
+    order_id: 'ORD00270',
+    channel: 'Campus Counter',
+    order_total: 9887.88
+  },
+  {
+    order_id: 'ORD00105',
+    channel: 'Campus Counter',
+    order_total: 9777
+  },
+  {
+    order_id: 'ORD00205',
+    channel: 'Mobile App',
+    order_total: 9719.92
+  },
+  {
+    order_id: 'ORD00026',
+    channel: 'Campus Counter',
+    order_total: 9381.14
+  }
+]
+Q4 orders by channel:
+[
+  {
+    _id: 'Website',
+    orders: 114
+  },
+  {
+    _id: 'Campus Counter',
+    orders: 95
+  },
+  {
+    _id: 'Mobile App',
+    orders: 88
+  }
+]
+Q5 relationship-aware order/customer query:
+[
+  {
+    order_id: 'ORD00054',
+    status: 'Completed',
+    segment: 'Faculty',
+    campus_zone: 'South'
+  },
+  {
+    order_id: 'ORD00123',
+    status: 'Completed',
+    segment: 'Faculty',
+    campus_zone: 'North'
+  },
+  {
+    order_id: 'ORD00015',
+    status: 'Completed',
+    segment: 'Undergraduate',
+    campus_zone: 'Central'
+  },
+  {
+    order_id: 'ORD00031',
+    status: 'Cancelled',
+    segment: 'Postgraduate',
+    campus_zone: 'South'
+  },
+  {
+    order_id: 'ORD00288',
+    status: 'Completed',
+    segment: 'Postgraduate',
+    campus_zone: 'Central'
+  }
+]
+Q6 product performance on completed orders:
+[
+  {
+    units_sold: 106,
+    product_id: 'BK007',
+    title: 'Economics Study Book 07',
+    category: 'Economics',
+    sales_inr: 131118.82
+  },
+  {
+    units_sold: 105,
+    product_id: 'BK010',
+    title: 'Design Study Book 10',
+    category: 'Design',
+    sales_inr: 101947.65
+  },
+  {
+    units_sold: 81,
+    product_id: 'BK001',
+    title: 'Management Study Book 01',
+    category: 'Management',
+    sales_inr: 87966.81
+  },
+  {
+    units_sold: 84,
+    product_id: 'BK014',
+    title: 'Literature Study Book 14',
+    category: 'Literature',
+    sales_inr: 78625.68
+  },
+  {
+    units_sold: 62,
+    product_id: 'BK013',
+    title: 'Technology Study Book 13',
+    category: 'Technology',
+    sales_inr: 77052.98
+  },
+  {
+    units_sold: 62,
+    product_id: 'BK003',
+    title: 'Technology Study Book 03',
+    category: 'Technology',
+    sales_inr: 70131.92
+  },
+  {
+    units_sold: 84,
+    product_id: 'BK006',
+    title: 'Management Study Book 06',
+    category: 'Management',
+    sales_inr: 59711.4
+  },
+  {
+    units_sold: 86,
+    product_id: 'BK009',
+    title: 'Literature Study Book 09',
+    category: 'Literature',
+    sales_inr: 59357.2
+  },
+  {
+    units_sold: 89,
+    product_id: 'BK002',
+    title: 'Economics Study Book 02',
+    category: 'Economics',
+    sales_inr: 57767.23
+  },
+  {
+    units_sold: 60,
+    product_id: 'BK011',
+    title: 'Management Study Book 11',
+    category: 'Management',
+    sales_inr: 56800.2
+  }
+]
+
+=== END ASSIGNMENT 1 ===

@@ -1,0 +1,362 @@
+[
+  {
+    "product_id": "P001",
+    "product_name": "Home Product 01",
+    "category": "Home",
+    "unit_price_inr": 7095.36
+  },
+  {
+    "product_id": "P002",
+    "product_name": "Beauty Product 02",
+    "category": "Beauty",
+    "unit_price_inr": 1638.51
+  },
+  {
+    "product_id": "P003",
+    "product_name": "Electronics Product 03",
+    "category": "Electronics",
+    "unit_price_inr": 7877.92
+  },
+  {
+    "product_id": "P004",
+    "product_name": "Fashion Product 04",
+    "category": "Fashion",
+    "unit_price_inr": 2844.41
+  },
+  {
+    "product_id": "P005",
+    "product_name": "Fitness Product 05",
+    "category": "Fitness",
+    "unit_price_inr": 1095.33
+  },
+  {
+    "product_id": "P006",
+    "product_name": "Kitchen Product 06",
+    "category": "Kitchen",
+    "unit_price_inr": 1431.12
+  },
+  {
+    "product_id": "P007",
+    "product_name": "Home Product 07",
+    "category": "Home",
+    "unit_price_inr": 1800.27
+  },
+  {
+    "product_id": "P008",
+    "product_name": "Beauty Product 08",
+    "category": "Beauty",
+    "unit_price_inr": 6123.26
+  },
+  {
+    "product_id": "P009",
+    "product_name": "Electronics Product 09",
+    "category": "Electronics",
+    "unit_price_inr": 6775.08
+  },
+  {
+    "product_id": "P010",
+    "product_name": "Fashion Product 10",
+    "category": "Fashion",
+    "unit_price_inr": 3226.39
+  },
+  {
+    "product_id": "P011",
+    "product_name": "Fitness Product 11",
+    "category": "Fitness",
+    "unit_price_inr": 2219.22
+  },
+  {
+    "product_id": "P012",
+    "product_name": "Kitchen Product 12",
+    "category": "Kitchen",
+    "unit_price_inr": 5329.51
+  },
+  {
+    "product_id": "P013",
+    "product_name": "Home Product 13",
+    "category": "Home",
+    "unit_price_inr": 4208.34
+  },
+  {
+    "product_id": "P014",
+    "product_name": "Beauty Product 14",
+    "category": "Beauty",
+    "unit_price_inr": 5164.41
+  },
+  {
+    "product_id": "P015",
+    "product_name": "Electronics Product 15",
+    "category": "Electronics",
+    "unit_price_inr": 833.12
+  },
+  {
+    "product_id": "P016",
+    "product_name": "Fashion Product 16",
+    "category": "Fashion",
+    "unit_price_inr": 2219.19
+  },
+  {
+    "product_id": "P017",
+    "product_name": "Fitness Product 17",
+    "category": "Fitness",
+    "unit_price_inr": 2747.12
+  },
+  {
+    "product_id": "P018",
+    "product_name": "Kitchen Product 18",
+    "category": "Kitchen",
+    "unit_price_inr": 3348.89
+  },
+  {
+    "product_id": "P019",
+    "product_name": "Home Product 19",
+    "category": "Home",
+    "unit_price_inr": 6665.26
+  },
+  {
+    "product_id": "P020",
+    "product_name": "Beauty Product 20",
+    "category": "Beauty",
+    "unit_price_inr": 1738.92
+  },
+  {
+    "product_id": "P021",
+    "product_name": "Electronics Product 21",
+    "category": "Electronics",
+    "unit_price_inr": 6943.8
+  },
+  {
+    "product_id": "P022",
+    "product_name": "Fashion Product 22",
+    "category": "Fashion",
+    "unit_price_inr": 6149.49
+  },
+  {
+    "product_id": "P023",
+    "product_name": "Fitness Product 23",
+    "category": "Fitness",
+    "unit_price_inr": 3803.94
+  },
+  {
+    "product_id": "P024",
+    "product_name": "Kitchen Product 24",
+    "category": "Kitchen",
+    "unit_price_inr": 6197.65
+  },
+  {
+    "product_id": "P025",
+    "product_name": "Home Product 25",
+    "category": "Home",
+    "unit_price_inr": 4225.58
+  },
+  {
+    "product_id": "P026",
+    "product_name": "Beauty Product 26",
+    "category": "Beauty",
+    "unit_price_inr": 2332.2
+  },
+  {
+    "product_id": "P027",
+    "product_name": "Electronics Product 27",
+    "category": "Electronics",
+    "unit_price_inr": 2963.88
+  },
+  {
+    "product_id": "P028",
+    "product_name": "Fashion Product 28",
+    "category": "Fashion",
+    "unit_price_inr": 4881.04
+  },
+  {
+    "product_id": "P029",
+    "product_name": "Fitness Product 29",
+    "category": "Fitness",
+    "unit_price_inr": 6884.27
+  },
+  {
+    "product_id": "P030",
+    "product_name": "Kitchen Product 30",
+    "category": "Kitchen",
+    "unit_price_inr": 2996.22
+  },
+  {
+    "product_id": "P031",
+    "product_name": "Home Product 31",
+    "category": "Home",
+    "unit_price_inr": 2575.73
+  },
+  {
+    "product_id": "P032",
+    "product_name": "Beauty Product 32",
+    "category": "Beauty",
+    "unit_price_inr": 1742.57
+  },
+  {
+    "product_id": "P033",
+    "product_name": "Electronics Product 33",
+    "category": "Electronics",
+    "unit_price_inr": 260.99
+  },
+  {
+    "product_id": "P034",
+    "product_name": "Fashion Product 34",
+    "category": "Fashion",
+    "unit_price_inr": 401.57
+  },
+  {
+    "product_id": "P035",
+    "product_name": "Fitness Product 35",
+    "category": "Fitness",
+    "unit_price_inr": 1278.67
+  },
+  {
+    "product_id": "P036",
+    "product_name": "Kitchen Product 36",
+    "category": "Kitchen",
+    "unit_price_inr": 6677.45
+  },
+  {
+    "product_id": "P037",
+    "product_name": "Home Product 37",
+    "category": "Home",
+    "unit_price_inr": 4717.24
+  },
+  {
+    "product_id": "P038",
+    "product_name": "Beauty Product 38",
+    "category": "Beauty",
+    "unit_price_inr": 3000.19
+  },
+  {
+    "product_id": "P039",
+    "product_name": "Electronics Product 39",
+    "category": "Electronics",
+    "unit_price_inr": 5915.39
+  },
+  {
+    "product_id": "P040",
+    "product_name": "Fashion Product 40",
+    "category": "Fashion",
+    "unit_price_inr": 4469.67
+  },
+  {
+    "product_id": "P041",
+    "product_name": "Fitness Product 41",
+    "category": "Fitness",
+    "unit_price_inr": 2660.51
+  },
+  {
+    "product_id": "P042",
+    "product_name": "Kitchen Product 42",
+    "category": "Kitchen",
+    "unit_price_inr": 1828.83
+  },
+  {
+    "product_id": "P043",
+    "product_name": "Home Product 43",
+    "category": "Home",
+    "unit_price_inr": 1268.92
+  },
+  {
+    "product_id": "P044",
+    "product_name": "Beauty Product 44",
+    "category": "Beauty",
+    "unit_price_inr": 3650.75
+  },
+  {
+    "product_id": "P045",
+    "product_name": "Electronics Product 45",
+    "category": "Electronics",
+    "unit_price_inr": 4418.99
+  },
+  {
+    "product_id": "P046",
+    "product_name": "Fashion Product 46",
+    "category": "Fashion",
+    "unit_price_inr": 5973.42
+  },
+  {
+    "product_id": "P047",
+    "product_name": "Fitness Product 47",
+    "category": "Fitness",
+    "unit_price_inr": 1309.55
+  },
+  {
+    "product_id": "P048",
+    "product_name": "Kitchen Product 48",
+    "category": "Kitchen",
+    "unit_price_inr": 443.31
+  },
+  {
+    "product_id": "P049",
+    "product_name": "Home Product 49",
+    "category": "Home",
+    "unit_price_inr": 5152.54
+  },
+  {
+    "product_id": "P050",
+    "product_name": "Beauty Product 50",
+    "category": "Beauty",
+    "unit_price_inr": 5675.39
+  },
+  {
+    "product_id": "P051",
+    "product_name": "Electronics Product 51",
+    "category": "Electronics",
+    "unit_price_inr": 3311.92
+  },
+  {
+    "product_id": "P052",
+    "product_name": "Fashion Product 52",
+    "category": "Fashion",
+    "unit_price_inr": 6584.2
+  },
+  {
+    "product_id": "P053",
+    "product_name": "Fitness Product 53",
+    "category": "Fitness",
+    "unit_price_inr": 3783.28
+  },
+  {
+    "product_id": "P054",
+    "product_name": "Kitchen Product 54",
+    "category": "Kitchen",
+    "unit_price_inr": 7554.39
+  },
+  {
+    "product_id": "P055",
+    "product_name": "Home Product 55",
+    "category": "Home",
+    "unit_price_inr": 2192.86
+  },
+  {
+    "product_id": "P056",
+    "product_name": "Beauty Product 56",
+    "category": "Beauty",
+    "unit_price_inr": 1513.78
+  },
+  {
+    "product_id": "P057",
+    "product_name": "Electronics Product 57",
+    "category": "Electronics",
+    "unit_price_inr": 1379.59
+  },
+  {
+    "product_id": "P058",
+    "product_name": "Fashion Product 58",
+    "category": "Fashion",
+    "unit_price_inr": 5271.12
+  },
+  {
+    "product_id": "P059",
+    "product_name": "Fitness Product 59",
+    "category": "Fitness",
+    "unit_price_inr": 3144.93
+  },
+  {
+    "product_id": "P060",
+    "product_name": "Kitchen Product 60",
+    "category": "Kitchen",
+    "unit_price_inr": 6305.9
+  }
+]

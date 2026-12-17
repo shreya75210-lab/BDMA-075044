@@ -1,0 +1,368 @@
+[
+  {
+    "customer_id": "CUS0001",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-02-25T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0002",
+    "segment": "Post graduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2025-01-27T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0003",
+    "segment": "Undergraduate",
+    "campus_zone": "northern",
+    "joined_at": "2025-08-09T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0004",
+    "segment": null,
+    "campus_zone": "South",
+    "joined_at": "2025-04-23T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0005",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-10-28T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0006",
+    "segment": "Postgraduate",
+    "campus_zone": "North",
+    "joined_at": "2024-02-26T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0007",
+    "segment": "Staff",
+    "campus_zone": "Hostel",
+    "joined_at": "2025-09-06T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0008",
+    "segment": "Undergraduate",
+    "campus_zone": "North",
+    "joined_at": "2024-04-12T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0009",
+    "segment": "Staff",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-02-05T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0010",
+    "segment": "Postgraduate",
+    "campus_zone": "North",
+    "joined_at": "2025-07-21T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0011",
+    "segment": "Staff",
+    "campus_zone": "South",
+    "joined_at": "2025-05-30T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0012",
+    "segment": "Postgraduate",
+    "campus_zone": "Central",
+    "joined_at": "2024-11-16T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0013",
+    "segment": "Postgraduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2025-05-31T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0014",
+    "segment": "Undergraduate",
+    "campus_zone": "South",
+    "joined_at": "2025-07-20T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0015",
+    "segment": "Staff",
+    "campus_zone": "South",
+    "joined_at": "2024-09-28T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0016",
+    "segment": "Faculty",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-06-20T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0017",
+    "segment": "Postgraduate",
+    "campus_zone": "Central",
+    "joined_at": "2025-06-15T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0018",
+    "segment": "Postgraduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-07-20T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0019",
+    "segment": "Undergraduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2025-07-06T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0020",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-01-09T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0021",
+    "segment": "Faculty",
+    "campus_zone": "Central",
+    "joined_at": "2024-05-16T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0022",
+    "segment": "Faculty",
+    "campus_zone": "Hostel",
+    "joined_at": "2025-01-07T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0023",
+    "segment": "Undergraduate",
+    "campus_zone": "North",
+    "joined_at": "2025-01-22T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0024",
+    "segment": "Staff",
+    "campus_zone": "Central",
+    "joined_at": "2025-08-10T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0025",
+    "segment": "Postgraduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-06-30T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0026",
+    "segment": "Undergraduate",
+    "campus_zone": "North",
+    "joined_at": "2024-10-27T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0027",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2025-03-24T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0028",
+    "segment": "Undergraduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-12-01T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0029",
+    "segment": "Undergraduate",
+    "campus_zone": "Central",
+    "joined_at": "2025-03-25T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0030",
+    "segment": "Staff",
+    "campus_zone": "Hostel",
+    "joined_at": "2025-04-12T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0031",
+    "segment": "Faculty",
+    "campus_zone": "Central",
+    "joined_at": "2024-10-09T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0032",
+    "segment": "Postgraduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2025-07-04T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0033",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2025-02-24T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0034",
+    "segment": "Faculty",
+    "campus_zone": "Central",
+    "joined_at": "2024-09-26T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0035",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-07-05T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0036",
+    "segment": "Undergraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-08-18T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0037",
+    "segment": "Postgraduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-02-14T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0038",
+    "segment": "Undergraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-10-08T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0039",
+    "segment": "Faculty",
+    "campus_zone": "North",
+    "joined_at": "2024-04-18T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0040",
+    "segment": "Staff",
+    "campus_zone": "Central",
+    "joined_at": "2024-06-08T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0041",
+    "segment": "Postgraduate",
+    "campus_zone": "North",
+    "joined_at": "2024-10-02T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0042",
+    "segment": "Postgraduate",
+    "campus_zone": "North",
+    "joined_at": "2025-06-15T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0043",
+    "segment": "Postgraduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-07-11T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0044",
+    "segment": "Undergraduate",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-02-03T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0045",
+    "segment": "Staff",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-12-12T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0046",
+    "segment": "Undergraduate",
+    "campus_zone": "Central",
+    "joined_at": "2025-09-18T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0047",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-03-15T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0048",
+    "segment": "Staff",
+    "campus_zone": "North",
+    "joined_at": "2025-03-24T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0049",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2025-09-24T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0050",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-10-18T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0051",
+    "segment": "Undergraduate",
+    "campus_zone": "Central",
+    "joined_at": "2024-06-12T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0052",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-04-09T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0053",
+    "segment": "Faculty",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-02-19T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0054",
+    "segment": "Staff",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-06-01T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0055",
+    "segment": "Faculty",
+    "campus_zone": "North",
+    "joined_at": "2024-11-05T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0056",
+    "segment": "Faculty",
+    "campus_zone": "North",
+    "joined_at": "2024-10-16T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0057",
+    "segment": "Faculty",
+    "campus_zone": "Hostel",
+    "joined_at": "2024-08-09T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0058",
+    "segment": "Undergraduate",
+    "campus_zone": "North",
+    "joined_at": "2025-03-02T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0059",
+    "segment": "Faculty",
+    "campus_zone": "South",
+    "joined_at": "2025-08-13T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0060",
+    "segment": "Staff",
+    "campus_zone": "North",
+    "joined_at": "2024-07-13T00:00:00+00:00"
+  },
+  {
+    "customer_id": "CUS0001",
+    "segment": "Postgraduate",
+    "campus_zone": "South",
+    "joined_at": "2024-02-25T00:00:00+00:00"
+  }
+]

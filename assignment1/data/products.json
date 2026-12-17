@@ -1,0 +1,107 @@
+[
+  {
+    "product_id": "BK001",
+    "title": "Management Study Book 01",
+    "category": "Management",
+    "unit_price": 1086.01,
+    "active": true
+  },
+  {
+    "product_id": "BK002",
+    "title": "Economics Study Book 02",
+    "category": "Economics",
+    "unit_price": 649.07,
+    "active": true
+  },
+  {
+    "product_id": "BK003",
+    "title": "Technology Study Book 03",
+    "category": "Technology",
+    "unit_price": 1131.16,
+    "active": true
+  },
+  {
+    "product_id": "BK004",
+    "title": "Literature Study Book 04",
+    "category": "Literature",
+    "unit_price": 575.26,
+    "active": true
+  },
+  {
+    "product_id": "BK005",
+    "title": "Design Study Book 05",
+    "category": "Design",
+    "unit_price": 212.13,
+    "active": true
+  },
+  {
+    "product_id": "BK006",
+    "title": "Management Study Book 06",
+    "category": "Management",
+    "unit_price": 710.85,
+    "active": true
+  },
+  {
+    "product_id": "BK007",
+    "title": "Economics Study Book 07",
+    "category": "Economics",
+    "unit_price": 1236.97,
+    "active": true
+  },
+  {
+    "product_id": "BK008",
+    "title": "Technology Study Book 08",
+    "category": "Technology",
+    "unit_price": 299.22,
+    "active": true
+  },
+  {
+    "product_id": "BK009",
+    "title": "Literature Study Book 09",
+    "category": "Literature",
+    "unit_price": 690.2,
+    "active": true
+  },
+  {
+    "product_id": "BK010",
+    "title": "Design Study Book 10",
+    "category": "Design",
+    "unit_price": 970.93,
+    "active": true
+  },
+  {
+    "product_id": "BK011",
+    "title": "Management Study Book 11",
+    "category": "Management",
+    "unit_price": 946.67,
+    "active": true
+  },
+  {
+    "product_id": "BK012",
+    "title": "Economics Study Book 12",
+    "category": "Economics",
+    "unit_price": 305.32,
+    "active": true
+  },
+  {
+    "product_id": "BK013",
+    "title": "Technology Study Book 13",
+    "category": "Technology",
+    "unit_price": 1242.79,
+    "active": true
+  },
+  {
+    "product_id": "BK014",
+    "title": "Literature Study Book 14",
+    "category": "Literature",
+    "unit_price": 936.02,
+    "active": true
+  },
+  {
+    "product_id": "BK015",
+    "title": "Design Study Book 15",
+    "category": "Design",
+    "unit_price": 187.09,
+    "active": true
+  }
+]

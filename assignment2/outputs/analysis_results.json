@@ -9,43 +9,318 @@
   "top_customer_revenue_share_pct": 1.05,
   "top_10_customer_revenue_share_pct": 6.83,
   "top_10_customers": [
-    {"customer_id":"EC0455","distinct_invoices":8,"revenue_inr":331642.71,"units":75},
-    {"customer_id":"EC0030","distinct_invoices":6,"revenue_inr":228576.26,"units":46},
-    {"customer_id":"EC0063","distinct_invoices":5,"revenue_inr":212873.45,"units":51},
-    {"customer_id":"EC0120","distinct_invoices":6,"revenue_inr":207500.56,"units":49},
-    {"customer_id":"EC0019","distinct_invoices":7,"revenue_inr":204958.38,"units":55},
-    {"customer_id":"EC0472","distinct_invoices":10,"revenue_inr":199292.93,"units":56},
-    {"customer_id":"EC0086","distinct_invoices":7,"revenue_inr":196401.43,"units":47},
-    {"customer_id":"EC0087","distinct_invoices":6,"revenue_inr":193093.85,"units":56},
-    {"customer_id":"EC0156","distinct_invoices":4,"revenue_inr":192953.73,"units":46},
-    {"customer_id":"EC0209","distinct_invoices":7,"revenue_inr":191042.66,"units":57}
+    {
+      "customer_id": "EC0455",
+      "distinct_invoices": 8,
+      "revenue_inr": 331642.71,
+      "units": 75
+    },
+    {
+      "customer_id": "EC0030",
+      "distinct_invoices": 6,
+      "revenue_inr": 228576.26,
+      "units": 46
+    },
+    {
+      "customer_id": "EC0063",
+      "distinct_invoices": 5,
+      "revenue_inr": 212873.45,
+      "units": 51
+    },
+    {
+      "customer_id": "EC0120",
+      "distinct_invoices": 6,
+      "revenue_inr": 207500.56,
+      "units": 49
+    },
+    {
+      "customer_id": "EC0019",
+      "distinct_invoices": 7,
+      "revenue_inr": 204958.38,
+      "units": 55
+    },
+    {
+      "customer_id": "EC0472",
+      "distinct_invoices": 10,
+      "revenue_inr": 199292.93,
+      "units": 56
+    },
+    {
+      "customer_id": "EC0086",
+      "distinct_invoices": 7,
+      "revenue_inr": 196401.43,
+      "units": 47
+    },
+    {
+      "customer_id": "EC0087",
+      "distinct_invoices": 6,
+      "revenue_inr": 193093.85,
+      "units": 56
+    },
+    {
+      "customer_id": "EC0156",
+      "distinct_invoices": 4,
+      "revenue_inr": 192953.73,
+      "units": 46
+    },
+    {
+      "customer_id": "EC0209",
+      "distinct_invoices": 7,
+      "revenue_inr": 191042.66,
+      "units": 57
+    }
   ],
   "top_15_products": [
-    {"product_id":"P036","product_name":"Kitchen Product 36","category":"Kitchen","distinct_invoices":58,"units_sold":178,"revenue_inr":1219349.54},
-    {"product_id":"P003","product_name":"Electronics Product 03","category":"Electronics","distinct_invoices":44,"units_sold":147,"revenue_inr":1142815.92},
-    {"product_id":"P060","product_name":"Kitchen Product 60","category":"Kitchen","distinct_invoices":55,"units_sold":174,"revenue_inr":1111189.20},
-    {"product_id":"P054","product_name":"Kitchen Product 54","category":"Kitchen","distinct_invoices":53,"units_sold":144,"revenue_inr":1092171.92},
-    {"product_id":"P001","product_name":"Home Product 01","category":"Home","distinct_invoices":51,"units_sold":152,"revenue_inr":1059357.15},
-    {"product_id":"P009","product_name":"Electronics Product 09","category":"Electronics","distinct_invoices":51,"units_sold":147,"revenue_inr":998130.02},
-    {"product_id":"P050","product_name":"Beauty Product 50","category":"Beauty","distinct_invoices":51,"units_sold":163,"revenue_inr":929008.06},
-    {"product_id":"P014","product_name":"Beauty Product 14","category":"Beauty","distinct_invoices":60,"units_sold":180,"revenue_inr":928067.66},
-    {"product_id":"P052","product_name":"Fashion Product 52","category":"Fashion","distinct_invoices":48,"units_sold":129,"revenue_inr":866622.07},
-    {"product_id":"P029","product_name":"Fitness Product 29","category":"Fitness","distinct_invoices":43,"units_sold":125,"revenue_inr":863071.54}
+    {
+      "product_id": "P036",
+      "product_name": "Kitchen Product 36",
+      "category": "Kitchen",
+      "distinct_invoices": 58,
+      "units_sold": 178,
+      "revenue_inr": 1219349.54
+    },
+    {
+      "product_id": "P003",
+      "product_name": "Electronics Product 03",
+      "category": "Electronics",
+      "distinct_invoices": 44,
+      "units_sold": 147,
+      "revenue_inr": 1142815.92
+    },
+    {
+      "product_id": "P060",
+      "product_name": "Kitchen Product 60",
+      "category": "Kitchen",
+      "distinct_invoices": 55,
+      "units_sold": 174,
+      "revenue_inr": 1111189.2
+    },
+    {
+      "product_id": "P054",
+      "product_name": "Kitchen Product 54",
+      "category": "Kitchen",
+      "distinct_invoices": 53,
+      "units_sold": 144,
+      "revenue_inr": 1092171.92
+    },
+    {
+      "product_id": "P001",
+      "product_name": "Home Product 01",
+      "category": "Home",
+      "distinct_invoices": 51,
+      "units_sold": 152,
+      "revenue_inr": 1059357.15
+    },
+    {
+      "product_id": "P009",
+      "product_name": "Electronics Product 09",
+      "category": "Electronics",
+      "distinct_invoices": 51,
+      "units_sold": 147,
+      "revenue_inr": 998130.02
+    },
+    {
+      "product_id": "P050",
+      "product_name": "Beauty Product 50",
+      "category": "Beauty",
+      "distinct_invoices": 51,
+      "units_sold": 163,
+      "revenue_inr": 929008.06
+    },
+    {
+      "product_id": "P014",
+      "product_name": "Beauty Product 14",
+      "category": "Beauty",
+      "distinct_invoices": 60,
+      "units_sold": 180,
+      "revenue_inr": 928067.66
+    },
+    {
+      "product_id": "P052",
+      "product_name": "Fashion Product 52",
+      "category": "Fashion",
+      "distinct_invoices": 48,
+      "units_sold": 129,
+      "revenue_inr": 866622.07
+    },
+    {
+      "product_id": "P029",
+      "product_name": "Fitness Product 29",
+      "category": "Fitness",
+      "distinct_invoices": 43,
+      "units_sold": 125,
+      "revenue_inr": 863071.54
+    },
+    {
+      "product_id": "P024",
+      "product_name": "Kitchen Product 24",
+      "category": "Kitchen",
+      "distinct_invoices": 46,
+      "units_sold": 133,
+      "revenue_inr": 852073.02
+    },
+    {
+      "product_id": "P028",
+      "product_name": "Fashion Product 28",
+      "category": "Fashion",
+      "distinct_invoices": 56,
+      "units_sold": 174,
+      "revenue_inr": 845917.87
+    },
+    {
+      "product_id": "P019",
+      "product_name": "Home Product 19",
+      "category": "Home",
+      "distinct_invoices": 44,
+      "units_sold": 127,
+      "revenue_inr": 842735.84
+    },
+    {
+      "product_id": "P012",
+      "product_name": "Kitchen Product 12",
+      "category": "Kitchen",
+      "distinct_invoices": 49,
+      "units_sold": 157,
+      "revenue_inr": 830920.85
+    },
+    {
+      "product_id": "P046",
+      "product_name": "Fashion Product 46",
+      "category": "Fashion",
+      "distinct_invoices": 45,
+      "units_sold": 138,
+      "revenue_inr": 826411.66
+    }
   ],
   "category_performance": [
-    {"category":"Kitchen","distinct_invoices":422,"units_sold":1470,"revenue_inr":6447930.25,"revenue_share_pct":20.41},
-    {"category":"Fashion","distinct_invoices":419,"units_sold":1396,"revenue_inr":5738015.62,"revenue_share_pct":18.17},
-    {"category":"Home","distinct_invoices":406,"units_sold":1381,"revenue_inr":5389300.11,"revenue_share_pct":17.06},
-    {"category":"Electronics","distinct_invoices":372,"units_sold":1305,"revenue_inr":5218125.37,"revenue_share_pct":16.52},
-    {"category":"Beauty","distinct_invoices":417,"units_sold":1396,"revenue_inr":4702596.88,"revenue_share_pct":14.89},
-    {"category":"Fitness","distinct_invoices":416,"units_sold":1401,"revenue_inr":4090707.86,"revenue_share_pct":12.95}
+    {
+      "category": "Kitchen",
+      "distinct_invoices": 422,
+      "units_sold": 1470,
+      "revenue_inr": 6447930.25,
+      "revenue_share_pct": 20.41
+    },
+    {
+      "category": "Fashion",
+      "distinct_invoices": 419,
+      "units_sold": 1396,
+      "revenue_inr": 5738015.62,
+      "revenue_share_pct": 18.17
+    },
+    {
+      "category": "Home",
+      "distinct_invoices": 406,
+      "units_sold": 1381,
+      "revenue_inr": 5389300.11,
+      "revenue_share_pct": 17.06
+    },
+    {
+      "category": "Electronics",
+      "distinct_invoices": 372,
+      "units_sold": 1305,
+      "revenue_inr": 5218125.37,
+      "revenue_share_pct": 16.52
+    },
+    {
+      "category": "Beauty",
+      "distinct_invoices": 417,
+      "units_sold": 1396,
+      "revenue_inr": 4702596.88,
+      "revenue_share_pct": 14.89
+    },
+    {
+      "category": "Fitness",
+      "distinct_invoices": 416,
+      "units_sold": 1401,
+      "revenue_inr": 4090707.86,
+      "revenue_share_pct": 12.95
+    }
   ],
-  "peak_revenue_month": {"month":"2025-07","distinct_invoices":112,"units_sold":822,"revenue_inr":3151573.23},
+  "peak_revenue_month": {
+    "month": "2025-07",
+    "distinct_invoices": 112,
+    "units_sold": 822,
+    "revenue_inr": 3151573.23
+  },
+  "monthly_performance": [
+    {
+      "month": "2025-01",
+      "distinct_invoices": 93,
+      "units_sold": 617,
+      "revenue_inr": 2338448.8
+    },
+    {
+      "month": "2025-02",
+      "distinct_invoices": 94,
+      "units_sold": 687,
+      "revenue_inr": 2588042.83
+    },
+    {
+      "month": "2025-03",
+      "distinct_invoices": 91,
+      "units_sold": 642,
+      "revenue_inr": 2518159.08
+    },
+    {
+      "month": "2025-04",
+      "distinct_invoices": 103,
+      "units_sold": 698,
+      "revenue_inr": 2799067.86
+    },
+    {
+      "month": "2025-05",
+      "distinct_invoices": 90,
+      "units_sold": 604,
+      "revenue_inr": 2269487.46
+    },
+    {
+      "month": "2025-06",
+      "distinct_invoices": 90,
+      "units_sold": 716,
+      "revenue_inr": 2843270.93
+    },
+    {
+      "month": "2025-07",
+      "distinct_invoices": 112,
+      "units_sold": 822,
+      "revenue_inr": 3151573.23
+    },
+    {
+      "month": "2025-08",
+      "distinct_invoices": 97,
+      "units_sold": 743,
+      "revenue_inr": 2833118.46
+    },
+    {
+      "month": "2025-09",
+      "distinct_invoices": 99,
+      "units_sold": 763,
+      "revenue_inr": 2716632.04
+    },
+    {
+      "month": "2025-10",
+      "distinct_invoices": 97,
+      "units_sold": 753,
+      "revenue_inr": 2645119.87
+    },
+    {
+      "month": "2025-11",
+      "distinct_invoices": 94,
+      "units_sold": 638,
+      "revenue_inr": 2272553.12
+    },
+    {
+      "month": "2025-12",
+      "distinct_invoices": 91,
+      "units_sold": 666,
+      "revenue_inr": 2611202.41
+    }
+  ],
   "metric_definitions": {
-    "invoice_frequency":"distinct invoice_no per customer",
-    "sales_value":"sum(quantity * unit_price_inr)",
-    "repeat_customer":"at least two distinct invoice numbers",
-    "unit":"INR"
+    "invoice_frequency": "distinct invoice_no per customer",
+    "sales_value": "sum(quantity * unit_price_inr)",
+    "repeat_customer": "at least two distinct invoice numbers",
+    "unit": "INR"
   },
   "interpretation_guardrails": [
     "Synthetic records do not represent a real retailer.",

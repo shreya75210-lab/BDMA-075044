@@ -1,0 +1,2502 @@
+[
+  {
+    "customer_id": "EC0001",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0002",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0003",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0004",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0005",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0006",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0007",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0008",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0009",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0010",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0011",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0012",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0013",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0014",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0015",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0016",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0017",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0018",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0019",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0020",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0021",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0022",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0023",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0024",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0025",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0026",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0027",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0028",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0029",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0030",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0031",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0032",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0033",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0034",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0035",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0036",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0037",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0038",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0039",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0040",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0041",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0042",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0043",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0044",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0045",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0046",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0047",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0048",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0049",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0050",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0051",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0052",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0053",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0054",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0055",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0056",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0057",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0058",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0059",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0060",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0061",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0062",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0063",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0064",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0065",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0066",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0067",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0068",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0069",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0070",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0071",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0072",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0073",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0074",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0075",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0076",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0077",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0078",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0079",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0080",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0081",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0082",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0083",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0084",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0085",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0086",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0087",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0088",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0089",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0090",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0091",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0092",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0093",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0094",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0095",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0096",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0097",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0098",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0099",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0100",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0101",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0102",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0103",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0104",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0105",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0106",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0107",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0108",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0109",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0110",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0111",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0112",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0113",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0114",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0115",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0116",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0117",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0118",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0119",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0120",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0121",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0122",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0123",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0124",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0125",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0126",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0127",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0128",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0129",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0130",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0131",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0132",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0133",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0134",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0135",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0136",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0137",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0138",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0139",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0140",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0141",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0142",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0143",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0144",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0145",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0146",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0147",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0148",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0149",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0150",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0151",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0152",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0153",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0154",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0155",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0156",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0157",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0158",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0159",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0160",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0161",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0162",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0163",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0164",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0165",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0166",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0167",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0168",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0169",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0170",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0171",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0172",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0173",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0174",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0175",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0176",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0177",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0178",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0179",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0180",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0181",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0182",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0183",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0184",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0185",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0186",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0187",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0188",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0189",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0190",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0191",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0192",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0193",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0194",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0195",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0196",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0197",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0198",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0199",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0200",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0201",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0202",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0203",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0204",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0205",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0206",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0207",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0208",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0209",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0210",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0211",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0212",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0213",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0214",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0215",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0216",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0217",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0218",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0219",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0220",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0221",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0222",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0223",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0224",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0225",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0226",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0227",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0228",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0229",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0230",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0231",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0232",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0233",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0234",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0235",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0236",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0237",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0238",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0239",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0240",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0241",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0242",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0243",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0244",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0245",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0246",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0247",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0248",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0249",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0250",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0251",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0252",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0253",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0254",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0255",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0256",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0257",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0258",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0259",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0260",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0261",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0262",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0263",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0264",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0265",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0266",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0267",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0268",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0269",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0270",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0271",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0272",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0273",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0274",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0275",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0276",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0277",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0278",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0279",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0280",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0281",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0282",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0283",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0284",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0285",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0286",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0287",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0288",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0289",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0290",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0291",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0292",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0293",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0294",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0295",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0296",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0297",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0298",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0299",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0300",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0301",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0302",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0303",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0304",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0305",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0306",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0307",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0308",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0309",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0310",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0311",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0312",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0313",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0314",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0315",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0316",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0317",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0318",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0319",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0320",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0321",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0322",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0323",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0324",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0325",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0326",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0327",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0328",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0329",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0330",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0331",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0332",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0333",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0334",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0335",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0336",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0337",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0338",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0339",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0340",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0341",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0342",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0343",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0344",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0345",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0346",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0347",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0348",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0349",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0350",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0351",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0352",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0353",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0354",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0355",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0356",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0357",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0358",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0359",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0360",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0361",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0362",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0363",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0364",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0365",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0366",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0367",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0368",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0369",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0370",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0371",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0372",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0373",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0374",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0375",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0376",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0377",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0378",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0379",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0380",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0381",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0382",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0383",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0384",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0385",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0386",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0387",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0388",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0389",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0390",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0391",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0392",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0393",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0394",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0395",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0396",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0397",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0398",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0399",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0400",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0401",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0402",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0403",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0404",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0405",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0406",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0407",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0408",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0409",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0410",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0411",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0412",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0413",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0414",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0415",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0416",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0417",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0418",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0419",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0420",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0421",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0422",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0423",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0424",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0425",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0426",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0427",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0428",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0429",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0430",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0431",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0432",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0433",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0434",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0435",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0436",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0437",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0438",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0439",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0440",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0441",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0442",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0443",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0444",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0445",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0446",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0447",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0448",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0449",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0450",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0451",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0452",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0453",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0454",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0455",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0456",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0457",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0458",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0459",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0460",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0461",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0462",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0463",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0464",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0465",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0466",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0467",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0468",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0469",
+    "segment": "New",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0470",
+    "segment": "Regular",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0471",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0472",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0473",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0474",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0475",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0476",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0477",
+    "segment": "Regular",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0478",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0479",
+    "segment": "New",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0480",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0481",
+    "segment": "Premium",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0482",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0483",
+    "segment": "Premium",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0484",
+    "segment": "New",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0485",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0486",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0487",
+    "segment": "Premium",
+    "region": "West"
+  },
+  {
+    "customer_id": "EC0488",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0489",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0490",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0491",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0492",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0493",
+    "segment": "Regular",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0494",
+    "segment": "Regular",
+    "region": "North"
+  },
+  {
+    "customer_id": "EC0495",
+    "segment": "Premium",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0496",
+    "segment": "Premium",
+    "region": "East"
+  },
+  {
+    "customer_id": "EC0497",
+    "segment": "New",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0498",
+    "segment": "Regular",
+    "region": "South"
+  },
+  {
+    "customer_id": "EC0499",
+    "segment": "New",
+    "region": "Central"
+  },
+  {
+    "customer_id": "EC0500",
+    "segment": "New",
+    "region": "South"
+  }
+]

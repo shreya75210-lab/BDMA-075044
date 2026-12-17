@@ -1,0 +1,6631 @@
+[
+  {
+    "order_id": "ORD00001",
+    "customer_id": "CUS0008",
+    "ordered_at": "2025-07-06T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 5131.39
+  },
+  {
+    "order_id": "ORD00002",
+    "customer_id": "CUS0036",
+    "ordered_at": "2025-09-05T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 6543.03
+  },
+  {
+    "order_id": "ORD00003",
+    "customer_id": "CUS0004",
+    "ordered_at": "2025-09-07T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 3304.76
+  },
+  {
+    "order_id": "ORD00004",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-07-06T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 2252.53
+  },
+  {
+    "order_id": "ORD00005",
+    "customer_id": "CUS0014",
+    "ordered_at": "2025-08-13T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 2234.16
+  },
+  {
+    "order_id": "ORD00006",
+    "customer_id": "CUS0051",
+    "ordered_at": "2025-04-27T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 2883.23
+  },
+  {
+    "order_id": "ORD00007",
+    "customer_id": "CUS0010",
+    "ordered_at": "2025-11-11T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 4696.54
+  },
+  {
+    "order_id": "ORD00011",
+    "customer_id": "CUS0017",
+    "ordered_at": "2025-03-13T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 6203.25
+  },
+  {
+    "order_id": "ORD00012",
+    "customer_id": "CUS0009",
+    "ordered_at": "2025-03-11T12:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 1150.52
+  },
+  {
+    "order_id": "ORD00013",
+    "customer_id": "CUS0048",
+    "ordered_at": "2025-05-01T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 1587.86
+  },
+  {
+    "order_id": "ORD00014",
+    "customer_id": "CUS0045",
+    "ordered_at": "2025-10-10T04:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 3,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00015",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-12-23T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 598.44
+  },
+  {
+    "order_id": "ORD00016",
+    "customer_id": "CUS0051",
+    "ordered_at": "2025-01-23T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 5087.0
+  },
+  {
+    "order_id": "ORD00017",
+    "customer_id": "CUS0009",
+    "ordered_at": "2025-11-08T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 3258.03
+  },
+  {
+    "order_id": "ORD00018",
+    "customer_id": "CUS0024",
+    "ordered_at": "2025-07-06T12:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00019",
+    "customer_id": "CUS0011",
+    "ordered_at": "2025-08-02T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 2706.99
+  },
+  {
+    "order_id": "ORD00020",
+    "customer_id": "CUS0038",
+    "ordered_at": "2025-09-22T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 946.67
+  },
+  {
+    "order_id": "ORD00021",
+    "customer_id": "CUS0036",
+    "ordered_at": "2025-08-21T08:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 212.13
+  },
+  {
+    "order_id": "ORD00022",
+    "customer_id": "CUS0020",
+    "ordered_at": "2025-01-05T08:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00023",
+    "customer_id": "CUS0008",
+    "ordered_at": "2025-10-01T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 1339.27
+  },
+  {
+    "order_id": "ORD00024",
+    "customer_id": "CUS0049",
+    "ordered_at": "2025-03-28T13:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 187.09
+  },
+  {
+    "order_id": "ORD00025",
+    "customer_id": "CUS0020",
+    "ordered_at": "2025-10-08T05:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 305.32
+  },
+  {
+    "order_id": "ORD00026",
+    "customer_id": "CUS0035",
+    "ordered_at": "2025-07-02T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 9381.14
+  },
+  {
+    "order_id": "ORD00027",
+    "customer_id": "CUS0009",
+    "ordered_at": "2025-04-03T09:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 2506.73
+  },
+  {
+    "order_id": "ORD00028",
+    "customer_id": "CUS0054",
+    "ordered_at": "2025-03-11T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 2070.6
+  },
+  {
+    "order_id": "ORD00029",
+    "customer_id": "CUS0045",
+    "ordered_at": "2025-06-12T16:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00030",
+    "customer_id": "CUS0009",
+    "ordered_at": "2025-11-05T13:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 1380.4
+  },
+  {
+    "order_id": "ORD00031",
+    "customer_id": "CUS0050",
+    "ordered_at": "2025-12-20T15:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00032",
+    "customer_id": "CUS0054",
+    "ordered_at": "2025-11-13T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 1380.4
+  },
+  {
+    "order_id": "ORD00033",
+    "customer_id": "CUS0043",
+    "ordered_at": "2025-10-15T03:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 305.32
+  },
+  {
+    "order_id": "ORD00034",
+    "customer_id": "CUS0041",
+    "ordered_at": "2025-06-24T03:00:00+00:00",
+    "status": "Pending",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 2912.79
+  },
+  {
+    "order_id": "ORD00035",
+    "customer_id": "CUS0049",
+    "ordered_at": "2025-03-26T14:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00036",
+    "customer_id": "CUS0059",
+    "ordered_at": "2025-08-29T08:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 1236.97
+  },
+  {
+    "order_id": "ORD00037",
+    "customer_id": "CUS0047",
+    "ordered_at": "2025-07-29T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 3578.9
+  },
+  {
+    "order_id": "ORD00038",
+    "customer_id": "CUS0039",
+    "ordered_at": "2025-10-03T00:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00039",
+    "customer_id": "CUS0034",
+    "ordered_at": "2025-08-14T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 1242.79
+  },
+  {
+    "order_id": "ORD00040",
+    "customer_id": "CUS0042",
+    "ordered_at": "2025-11-21T08:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 936.02
+  },
+  {
+    "order_id": "ORD00041",
+    "customer_id": "CUS0010",
+    "ordered_at": "2025-03-17T11:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 3710.91
+  },
+  {
+    "order_id": "ORD00042",
+    "customer_id": "CUS0026",
+    "ordered_at": "2025-09-23T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 2241.08
+  },
+  {
+    "order_id": "ORD00043",
+    "customer_id": "CUS0003",
+    "ordered_at": "2025-11-07T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 7715.5
+  },
+  {
+    "order_id": "ORD00044",
+    "customer_id": "CUS0026",
+    "ordered_at": "2025-03-15T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 4842.07
+  },
+  {
+    "order_id": "ORD00045",
+    "customer_id": "CUS0058",
+    "ordered_at": "2025-10-27T03:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 2132.55
+  },
+  {
+    "order_id": "ORD00046",
+    "customer_id": "CUS0016",
+    "ordered_at": "2025-09-14T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 3,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 5844.51
+  },
+  {
+    "order_id": "ORD00047",
+    "customer_id": "CUS0054",
+    "ordered_at": "2025-08-25T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 1183.06
+  },
+  {
+    "order_id": "ORD00048",
+    "customer_id": "CUS0021",
+    "ordered_at": "2025-09-11T18:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00049",
+    "customer_id": "CUS0019",
+    "ordered_at": "2025-07-26T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 424.26
+  },
+  {
+    "order_id": "ORD00050",
+    "customer_id": "CUS0055",
+    "ordered_at": "2025-08-04T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 2119.08
+  },
+  {
+    "order_id": "ORD00051",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-05-22T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 2207.9
+  },
+  {
+    "order_id": "ORD00052",
+    "customer_id": "CUS0054",
+    "ordered_at": "2025-07-08T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 4422.67
+  },
+  {
+    "order_id": "ORD00053",
+    "customer_id": "CUS0011",
+    "ordered_at": "2025-10-08T20:00:00+00:00",
+    "status": "Returned",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00054",
+    "customer_id": "CUS0059",
+    "ordered_at": "2025-12-25T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 4261.68
+  },
+  {
+    "order_id": "ORD00055",
+    "customer_id": "CUS0008",
+    "ordered_at": "2025-08-23T08:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 5239.66
+  },
+  {
+    "order_id": "ORD00056",
+    "customer_id": "CUS0033",
+    "ordered_at": "2025-07-21T09:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 7641.8
+  },
+  {
+    "order_id": "ORD00057",
+    "customer_id": "CUS0052",
+    "ordered_at": "2025-11-09T16:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 3282.25
+  },
+  {
+    "order_id": "ORD00058",
+    "customer_id": "CUS0050",
+    "ordered_at": "2025-02-04T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 3346.85
+  },
+  {
+    "order_id": "ORD00059",
+    "customer_id": "CUS0025",
+    "ordered_at": "2025-07-14T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 7026.66
+  },
+  {
+    "order_id": "ORD00060",
+    "customer_id": "CUS0002",
+    "ordered_at": "2025-02-11T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 6504.27
+  },
+  {
+    "order_id": "ORD00061",
+    "customer_id": "CUS0030",
+    "ordered_at": "2025-02-02T18:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00062",
+    "customer_id": "CUS0004",
+    "ordered_at": "2025-07-14T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 2485.58
+  },
+  {
+    "order_id": "ORD00063",
+    "customer_id": "CUS0014",
+    "ordered_at": "2025-05-23T02:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00064",
+    "customer_id": "CUS0003",
+    "ordered_at": "2025-07-24T07:00:00+00:00",
+    "status": "Returned",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00065",
+    "customer_id": "CUS0053",
+    "ordered_at": "2025-08-24T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 8062.2
+  },
+  {
+    "order_id": "ORD00066",
+    "customer_id": "CUS0026",
+    "ordered_at": "2025-03-09T15:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00067",
+    "customer_id": "CUS0005",
+    "ordered_at": "2025-01-22T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 636.39
+  },
+  {
+    "order_id": "ORD00068",
+    "customer_id": "CUS0028",
+    "ordered_at": "2025-07-12T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 4406.93
+  },
+  {
+    "order_id": "ORD00069",
+    "customer_id": "CUS0049",
+    "ordered_at": "2025-04-26T14:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 5080.8
+  },
+  {
+    "order_id": "ORD00070",
+    "customer_id": "CUS0055",
+    "ordered_at": "2025-07-26T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 3218.56
+  },
+  {
+    "order_id": "ORD00071",
+    "customer_id": "CUS0014",
+    "ordered_at": "2025-08-23T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 4498.3
+  },
+  {
+    "order_id": "ORD00072",
+    "customer_id": "CUS0056",
+    "ordered_at": "2025-01-31T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 3,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 4211.36
+  },
+  {
+    "order_id": "ORD00073",
+    "customer_id": "CUS0032",
+    "ordered_at": "2025-01-17T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 3,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 1851.98
+  },
+  {
+    "order_id": "ORD00074",
+    "customer_id": "CUS0017",
+    "ordered_at": "2025-07-05T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 4660.65
+  },
+  {
+    "order_id": "ORD00075",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-11-09T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 4289.53
+  },
+  {
+    "order_id": "ORD00076",
+    "customer_id": "CUS0018",
+    "ordered_at": "2025-12-07T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 4279.9
+  },
+  {
+    "order_id": "ORD00077",
+    "customer_id": "CUS0028",
+    "ordered_at": "2025-08-03T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 4996.35
+  },
+  {
+    "order_id": "ORD00078",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-04-13T05:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 4027.25
+  },
+  {
+    "order_id": "ORD00079",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-01-03T10:00:00+00:00",
+    "status": "Pending",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 1242.79
+  },
+  {
+    "order_id": "ORD00080",
+    "customer_id": "CUS0042",
+    "ordered_at": "2025-11-04T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 2234.16
+  },
+  {
+    "order_id": "ORD00081",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-08-18T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 1185.9
+  },
+  {
+    "order_id": "ORD00082",
+    "customer_id": "CUS0037",
+    "ordered_at": "2025-06-18T18:00:00+00:00",
+    "status": "Returned",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00083",
+    "customer_id": "CUS0060",
+    "ordered_at": "2025-10-11T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 1607.32
+  },
+  {
+    "order_id": "ORD00084",
+    "customer_id": "CUS0006",
+    "ordered_at": "2025-04-14T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 6994.33
+  },
+  {
+    "order_id": "ORD00085",
+    "customer_id": "CUS0044",
+    "ordered_at": "2025-12-02T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 3494.55
+  },
+  {
+    "order_id": "ORD00086",
+    "customer_id": "CUS0055",
+    "ordered_at": "2025-12-09T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 2912.79
+  },
+  {
+    "order_id": "ORD00087",
+    "customer_id": "CUS0057",
+    "ordered_at": "2025-08-22T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 3069.68
+  },
+  {
+    "order_id": "ORD00088",
+    "customer_id": "CUS0029",
+    "ordered_at": "2025-03-28T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 424.26
+  },
+  {
+    "order_id": "ORD00089",
+    "customer_id": "CUS0048",
+    "ordered_at": "2025-08-23T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 4321.55
+  },
+  {
+    "order_id": "ORD00090",
+    "customer_id": "CUS0005",
+    "ordered_at": "2025-12-15T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 4846.44
+  },
+  {
+    "order_id": "ORD00091",
+    "customer_id": "CUS0029",
+    "ordered_at": "2025-08-20T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 1872.04
+  },
+  {
+    "order_id": "ORD00092",
+    "customer_id": "CUS0010",
+    "ordered_at": "2025-05-14T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 3167.45
+  },
+  {
+    "order_id": "ORD00093",
+    "customer_id": "CUS0050",
+    "ordered_at": "2025-07-10T19:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 3,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 6146.87
+  },
+  {
+    "order_id": "ORD00094",
+    "customer_id": "CUS0016",
+    "ordered_at": "2025-09-16T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 7661.51
+  },
+  {
+    "order_id": "ORD00095",
+    "customer_id": "CUS0005",
+    "ordered_at": "2025-09-11T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 1271.84
+  },
+  {
+    "order_id": "ORD00096",
+    "customer_id": "CUS0016",
+    "ordered_at": "2025-01-24T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 1532.2
+  },
+  {
+    "order_id": "ORD00097",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-08-03T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 2070.6
+  },
+  {
+    "order_id": "ORD00098",
+    "customer_id": "CUS0002",
+    "ordered_at": "2025-12-17T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 5385.64
+  },
+  {
+    "order_id": "ORD00099",
+    "customer_id": "CUS0017",
+    "ordered_at": "2025-07-18T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 6753.35
+  },
+  {
+    "order_id": "ORD00100",
+    "customer_id": "CUS0035",
+    "ordered_at": "2025-10-28T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 7018.99
+  },
+  {
+    "order_id": "ORD00101",
+    "customer_id": "CUS0011",
+    "ordered_at": "2025-11-23T19:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 561.27
+  },
+  {
+    "order_id": "ORD00102",
+    "customer_id": "CUS0019",
+    "ordered_at": "2025-01-24T13:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 3,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 1725.78
+  },
+  {
+    "order_id": "ORD00103",
+    "customer_id": "CUS0055",
+    "ordered_at": "2025-11-20T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 970.93
+  },
+  {
+    "order_id": "ORD00104",
+    "customer_id": "CUS0018",
+    "ordered_at": "2025-09-07T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 4608.89
+  },
+  {
+    "order_id": "ORD00105",
+    "customer_id": "CUS0043",
+    "ordered_at": "2025-04-27T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 9777.0
+  },
+  {
+    "order_id": "ORD00106",
+    "customer_id": "CUS0003",
+    "ordered_at": "2025-02-18T05:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 3193.53
+  },
+  {
+    "order_id": "ORD00107",
+    "customer_id": "CUS0052",
+    "ordered_at": "2025-01-12T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 636.39
+  },
+  {
+    "order_id": "ORD00108",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-09-08T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 305.32
+  },
+  {
+    "order_id": "ORD00109",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-03-27T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 2878.16
+  },
+  {
+    "order_id": "ORD00110",
+    "customer_id": "CUS0035",
+    "ordered_at": "2025-06-08T09:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 4966.93
+  },
+  {
+    "order_id": "ORD00111",
+    "customer_id": "CUS0003",
+    "ordered_at": "2025-01-06T19:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 7288.83
+  },
+  {
+    "order_id": "ORD00112",
+    "customer_id": "CUS0059",
+    "ordered_at": "2025-05-28T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 3,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 4219.14
+  },
+  {
+    "order_id": "ORD00113",
+    "customer_id": "CUS0049",
+    "ordered_at": "2025-12-01T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 1298.14
+  },
+  {
+    "order_id": "ORD00114",
+    "customer_id": "CUS0052",
+    "ordered_at": "2025-10-07T07:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 1421.7
+  },
+  {
+    "order_id": "ORD00115",
+    "customer_id": "CUS0027",
+    "ordered_at": "2025-07-05T07:00:00+00:00",
+    "status": "Returned",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00116",
+    "customer_id": "CUS0048",
+    "ordered_at": "2025-11-03T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 2070.6
+  },
+  {
+    "order_id": "ORD00117",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-04-14T08:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 6262.27
+  },
+  {
+    "order_id": "ORD00118",
+    "customer_id": "CUS0035",
+    "ordered_at": "2025-06-21T09:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 3524.14
+  },
+  {
+    "order_id": "ORD00119",
+    "customer_id": "CUS0016",
+    "ordered_at": "2025-08-05T16:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 3716.73
+  },
+  {
+    "order_id": "ORD00120",
+    "customer_id": "CUS0039",
+    "ordered_at": "2025-01-01T05:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 1421.7
+  },
+  {
+    "order_id": "ORD00121",
+    "customer_id": "CUS0060",
+    "ordered_at": "2025-09-29T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 1991.04
+  },
+  {
+    "order_id": "ORD00122",
+    "customer_id": "CUS0038",
+    "ordered_at": "2025-08-20T09:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 936.02
+  },
+  {
+    "order_id": "ORD00123",
+    "customer_id": "CUS0056",
+    "ordered_at": "2025-12-25T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 710.85
+  },
+  {
+    "order_id": "ORD00124",
+    "customer_id": "CUS0008",
+    "ordered_at": "2025-04-11T09:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 3,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 6365.59
+  },
+  {
+    "order_id": "ORD00125",
+    "customer_id": "CUS0012",
+    "ordered_at": "2025-11-22T08:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 5386.73
+  },
+  {
+    "order_id": "ORD00126",
+    "customer_id": "CUS0013",
+    "ordered_at": "2025-01-20T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 5076.54
+  },
+  {
+    "order_id": "ORD00127",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-03-20T17:00:00+00:00",
+    "status": "Returned",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00128",
+    "customer_id": "CUS0014",
+    "ordered_at": "2025-11-15T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 7515.78
+  },
+  {
+    "order_id": "ORD00129",
+    "customer_id": "CUS0036",
+    "ordered_at": "2025-02-13T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 3,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 4565.79
+  },
+  {
+    "order_id": "ORD00130",
+    "customer_id": "CUS0039",
+    "ordered_at": "2025-03-06T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 299.22
+  },
+  {
+    "order_id": "ORD00131",
+    "customer_id": "CUS0038",
+    "ordered_at": "2025-06-28T08:00:00+00:00",
+    "status": "Pending",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 1321.49
+  },
+  {
+    "order_id": "ORD00132",
+    "customer_id": "CUS0002",
+    "ordered_at": "2025-03-17T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 7568.74
+  },
+  {
+    "order_id": "ORD00133",
+    "customer_id": "CUS0018",
+    "ordered_at": "2025-05-15T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 5542.51
+  },
+  {
+    "order_id": "ORD00134",
+    "customer_id": "CUS0049",
+    "ordered_at": "2025-12-18T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 575.26
+  },
+  {
+    "order_id": "ORD00135",
+    "customer_id": "CUS0020",
+    "ordered_at": "2025-01-04T09:00:00+00:00",
+    "status": "Returned",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00136",
+    "customer_id": "CUS0024",
+    "ordered_at": "2025-12-08T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 3,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 3303.45
+  },
+  {
+    "order_id": "ORD00137",
+    "customer_id": "CUS0026",
+    "ordered_at": "2025-06-22T08:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 3084.02
+  },
+  {
+    "order_id": "ORD00138",
+    "customer_id": "CUS0018",
+    "ordered_at": "2025-05-19T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 2851.58
+  },
+  {
+    "order_id": "ORD00139",
+    "customer_id": "CUS0026",
+    "ordered_at": "2025-01-20T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 6801.39
+  },
+  {
+    "order_id": "ORD00140",
+    "customer_id": "CUS0035",
+    "ordered_at": "2025-07-20T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 305.32
+  },
+  {
+    "order_id": "ORD00141",
+    "customer_id": "CUS0032",
+    "ordered_at": "2025-07-18T12:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 3,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00142",
+    "customer_id": "CUS0053",
+    "ordered_at": "2025-08-06T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 5068.73
+  },
+  {
+    "order_id": "ORD00143",
+    "customer_id": "CUS0053",
+    "ordered_at": "2025-02-07T15:00:00+00:00",
+    "status": "Returned",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00144",
+    "customer_id": "CUS0022",
+    "ordered_at": "2025-11-29T13:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 4859.53
+  },
+  {
+    "order_id": "ORD00145",
+    "customer_id": "CUS0003",
+    "ordered_at": "2025-05-02T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 2556.81
+  },
+  {
+    "order_id": "ORD00146",
+    "customer_id": "CUS0031",
+    "ordered_at": "2025-10-06T09:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 7500.83
+  },
+  {
+    "order_id": "ORD00147",
+    "customer_id": "CUS0010",
+    "ordered_at": "2025-11-29T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 3,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 5565.5
+  },
+  {
+    "order_id": "ORD00148",
+    "customer_id": "CUS0055",
+    "ordered_at": "2025-12-03T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 6066.09
+  },
+  {
+    "order_id": "ORD00149",
+    "customer_id": "CUS0026",
+    "ordered_at": "2025-08-13T04:00:00+00:00",
+    "status": "Returned",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00150",
+    "customer_id": "CUS0028",
+    "ordered_at": "2025-09-11T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 7559.72
+  },
+  {
+    "order_id": "ORD00151",
+    "customer_id": "CUS0059",
+    "ordered_at": "2025-10-02T05:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 3,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 3393.48
+  },
+  {
+    "order_id": "ORD00152",
+    "customer_id": "CUS0011",
+    "ordered_at": "2025-01-24T01:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00153",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-01-12T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 897.66
+  },
+  {
+    "order_id": "ORD00154",
+    "customer_id": "CUS0048",
+    "ordered_at": "2025-12-13T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 710.85
+  },
+  {
+    "order_id": "ORD00155",
+    "customer_id": "CUS0036",
+    "ordered_at": "2025-09-06T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 4878.66
+  },
+  {
+    "order_id": "ORD00156",
+    "customer_id": "CUS0028",
+    "ordered_at": "2025-06-15T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 3397.43
+  },
+  {
+    "order_id": "ORD00157",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-04-14T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 7152.32
+  },
+  {
+    "order_id": "ORD00158",
+    "customer_id": "CUS0030",
+    "ordered_at": "2025-02-07T13:00:00+00:00",
+    "status": "Returned",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00159",
+    "customer_id": "CUS0021",
+    "ordered_at": "2025-11-15T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 6556.74
+  },
+  {
+    "order_id": "ORD00160",
+    "customer_id": "CUS0005",
+    "ordered_at": "2025-05-11T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 649.07
+  },
+  {
+    "order_id": "ORD00161",
+    "customer_id": "CUS0010",
+    "ordered_at": "2025-10-25T07:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 5882.36
+  },
+  {
+    "order_id": "ORD00162",
+    "customer_id": "CUS0039",
+    "ordered_at": "2025-03-11T03:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 1150.52
+  },
+  {
+    "order_id": "ORD00163",
+    "customer_id": "CUS0024",
+    "ordered_at": "2025-07-07T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 5016.89
+  },
+  {
+    "order_id": "ORD00164",
+    "customer_id": "CUS0042",
+    "ordered_at": "2025-06-08T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 299.22
+  },
+  {
+    "order_id": "ORD00165",
+    "customer_id": "CUS0047",
+    "ordered_at": "2025-11-08T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 2262.32
+  },
+  {
+    "order_id": "ORD00166",
+    "customer_id": "CUS0048",
+    "ordered_at": "2025-01-23T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 3030.21
+  },
+  {
+    "order_id": "ORD00167",
+    "customer_id": "CUS0001",
+    "ordered_at": "2025-09-27T10:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00168",
+    "customer_id": "CUS0057",
+    "ordered_at": "2025-05-12T11:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 611.35
+  },
+  {
+    "order_id": "ORD00169",
+    "customer_id": "CUS0012",
+    "ordered_at": "2025-01-24T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 2495.03
+  },
+  {
+    "order_id": "ORD00170",
+    "customer_id": "CUS0024",
+    "ordered_at": "2025-03-14T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 4817.05
+  },
+  {
+    "order_id": "ORD00171",
+    "customer_id": "CUS0040",
+    "ordered_at": "2025-01-11T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 1947.21
+  },
+  {
+    "order_id": "ORD00172",
+    "customer_id": "CUS0047",
+    "ordered_at": "2025-02-19T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 1873.4
+  },
+  {
+    "order_id": "ORD00173",
+    "customer_id": "CUS0035",
+    "ordered_at": "2025-06-21T19:00:00+00:00",
+    "status": "Returned",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00174",
+    "customer_id": "CUS0008",
+    "ordered_at": "2025-12-19T13:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 5196.14
+  },
+  {
+    "order_id": "ORD00175",
+    "customer_id": "CUS0029",
+    "ordered_at": "2025-02-12T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 3,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 3655.63
+  },
+  {
+    "order_id": "ORD00176",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-04-12T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 2583.54
+  },
+  {
+    "order_id": "ORD00177",
+    "customer_id": "CUS0021",
+    "ordered_at": "2025-07-18T07:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 4502.37
+  },
+  {
+    "order_id": "ORD00178",
+    "customer_id": "CUS0032",
+    "ordered_at": "2025-08-03T18:00:00+00:00",
+    "status": "Returned",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00179",
+    "customer_id": "CUS0040",
+    "ordered_at": "2025-12-19T09:00:00+00:00",
+    "status": "Returned",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00180",
+    "customer_id": "CUS0021",
+    "ordered_at": "2025-04-06T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 1529.65
+  },
+  {
+    "order_id": "ORD00181",
+    "customer_id": "CUS0036",
+    "ordered_at": "2025-06-03T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 6193.12
+  },
+  {
+    "order_id": "ORD00182",
+    "customer_id": "CUS0051",
+    "ordered_at": "2025-11-22T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 212.13
+  },
+  {
+    "order_id": "ORD00183",
+    "customer_id": "CUS0030",
+    "ordered_at": "2025-09-16T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 1872.04
+  },
+  {
+    "order_id": "ORD00184",
+    "customer_id": "CUS0060",
+    "ordered_at": "2025-01-08T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 4148.43
+  },
+  {
+    "order_id": "ORD00185",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-05-10T10:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00186",
+    "customer_id": "CUS0014",
+    "ordered_at": "2025-01-29T09:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 936.02
+  },
+  {
+    "order_id": "ORD00187",
+    "customer_id": "CUS0025",
+    "ordered_at": "2025-10-20T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 1574.78
+  },
+  {
+    "order_id": "ORD00188",
+    "customer_id": "CUS0055",
+    "ordered_at": "2025-06-07T05:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 3194.72
+  },
+  {
+    "order_id": "ORD00189",
+    "customer_id": "CUS0018",
+    "ordered_at": "2025-10-17T07:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 936.02
+  },
+  {
+    "order_id": "ORD00190",
+    "customer_id": "CUS0060",
+    "ordered_at": "2025-08-06T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 946.67
+  },
+  {
+    "order_id": "ORD00191",
+    "customer_id": "CUS0012",
+    "ordered_at": "2025-02-11T09:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 3,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 7308.94
+  },
+  {
+    "order_id": "ORD00192",
+    "customer_id": "CUS0059",
+    "ordered_at": "2025-11-27T16:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 690.2
+  },
+  {
+    "order_id": "ORD00193",
+    "customer_id": "CUS0058",
+    "ordered_at": "2025-01-05T07:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 4597.48
+  },
+  {
+    "order_id": "ORD00194",
+    "customer_id": "CUS0021",
+    "ordered_at": "2025-02-02T19:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 5907.73
+  },
+  {
+    "order_id": "ORD00195",
+    "customer_id": "CUS0058",
+    "ordered_at": "2025-04-18T11:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 3,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 7316.52
+  },
+  {
+    "order_id": "ORD00196",
+    "customer_id": "CUS0060",
+    "ordered_at": "2025-09-01T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 4192.0
+  },
+  {
+    "order_id": "ORD00197",
+    "customer_id": "CUS0031",
+    "ordered_at": "2025-04-08T16:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 305.32
+  },
+  {
+    "order_id": "ORD00198",
+    "customer_id": "CUS0003",
+    "ordered_at": "2025-07-16T07:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 2590.93
+  },
+  {
+    "order_id": "ORD00199",
+    "customer_id": "CUS0026",
+    "ordered_at": "2025-05-07T17:00:00+00:00",
+    "status": "Pending",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 5835.93
+  },
+  {
+    "order_id": "ORD00200",
+    "customer_id": "CUS0023",
+    "ordered_at": "2025-04-15T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 4665.83
+  },
+  {
+    "order_id": "ORD00201",
+    "customer_id": "CUS0019",
+    "ordered_at": "2025-10-17T13:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 3472.24
+  },
+  {
+    "order_id": "ORD00202",
+    "customer_id": "CUS0022",
+    "ordered_at": "2025-03-09T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 3374.3
+  },
+  {
+    "order_id": "ORD00203",
+    "customer_id": "CUS0047",
+    "ordered_at": "2025-04-11T20:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 4530.1
+  },
+  {
+    "order_id": "ORD00204",
+    "customer_id": "CUS0015",
+    "ordered_at": "2025-07-16T16:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 903.76
+  },
+  {
+    "order_id": "ORD00205",
+    "customer_id": "CUS0021",
+    "ordered_at": "2025-05-20T07:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 9719.92
+  },
+  {
+    "order_id": "ORD00206",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-07-23T13:00:00+00:00",
+    "status": "Returned",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00207",
+    "customer_id": "CUS0057",
+    "ordered_at": "2025-04-28T04:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 5584.86
+  },
+  {
+    "order_id": "ORD00208",
+    "customer_id": "CUS0016",
+    "ordered_at": "2025-07-09T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 3854.16
+  },
+  {
+    "order_id": "ORD00209",
+    "customer_id": "CUS0017",
+    "ordered_at": "2025-04-24T03:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 1380.4
+  },
+  {
+    "order_id": "ORD00210",
+    "customer_id": "CUS0057",
+    "ordered_at": "2025-09-07T19:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00211",
+    "customer_id": "CUS0021",
+    "ordered_at": "2025-02-14T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 4102.55
+  },
+  {
+    "order_id": "ORD00212",
+    "customer_id": "CUS0025",
+    "ordered_at": "2025-04-02T05:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00213",
+    "customer_id": "CUS0015",
+    "ordered_at": "2025-06-30T16:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 1242.79
+  },
+  {
+    "order_id": "ORD00214",
+    "customer_id": "CUS0034",
+    "ordered_at": "2025-12-16T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 877.29
+  },
+  {
+    "order_id": "ORD00215",
+    "customer_id": "CUS0040",
+    "ordered_at": "2025-03-01T04:00:00+00:00",
+    "status": "Returned",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00216",
+    "customer_id": "CUS0024",
+    "ordered_at": "2025-02-23T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 5589.24
+  },
+  {
+    "order_id": "ORD00217",
+    "customer_id": "CUS0008",
+    "ordered_at": "2025-10-24T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 5056.22
+  },
+  {
+    "order_id": "ORD00218",
+    "customer_id": "CUS0004",
+    "ordered_at": "2025-08-25T11:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 6744.1
+  },
+  {
+    "order_id": "ORD00219",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-07-13T23:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 6179.17
+  },
+  {
+    "order_id": "ORD00220",
+    "customer_id": "CUS0050",
+    "ordered_at": "2025-09-15T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 5361.81
+  },
+  {
+    "order_id": "ORD00221",
+    "customer_id": "CUS0035",
+    "ordered_at": "2025-06-19T16:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 2856.97
+  },
+  {
+    "order_id": "ORD00222",
+    "customer_id": "CUS0027",
+    "ordered_at": "2025-05-12T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 3258.03
+  },
+  {
+    "order_id": "ORD00223",
+    "customer_id": "CUS0031",
+    "ordered_at": "2025-06-08T12:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00224",
+    "customer_id": "CUS0028",
+    "ordered_at": "2025-04-12T03:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 5795.08
+  },
+  {
+    "order_id": "ORD00225",
+    "customer_id": "CUS0033",
+    "ordered_at": "2025-02-13T07:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 3,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 6377.34
+  },
+  {
+    "order_id": "ORD00226",
+    "customer_id": "CUS0006",
+    "ordered_at": "2025-05-31T07:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 5290.82
+  },
+  {
+    "order_id": "ORD00227",
+    "customer_id": "CUS0025",
+    "ordered_at": "2025-02-24T21:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 2666.85
+  },
+  {
+    "order_id": "ORD00228",
+    "customer_id": "CUS0038",
+    "ordered_at": "2025-11-06T13:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 2132.55
+  },
+  {
+    "order_id": "ORD00229",
+    "customer_id": "CUS0047",
+    "ordered_at": "2025-07-21T05:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 4896.54
+  },
+  {
+    "order_id": "ORD00230",
+    "customer_id": "CUS0013",
+    "ordered_at": "2025-10-09T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 3039.94
+  },
+  {
+    "order_id": "ORD00231",
+    "customer_id": "CUS0038",
+    "ordered_at": "2025-11-10T16:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 3253.8
+  },
+  {
+    "order_id": "ORD00232",
+    "customer_id": "CUS0011",
+    "ordered_at": "2025-12-08T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 6251.84
+  },
+  {
+    "order_id": "ORD00233",
+    "customer_id": "CUS0012",
+    "ordered_at": "2025-11-17T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 212.13
+  },
+  {
+    "order_id": "ORD00234",
+    "customer_id": "CUS0016",
+    "ordered_at": "2025-03-22T18:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 1150.52
+  },
+  {
+    "order_id": "ORD00235",
+    "customer_id": "CUS0038",
+    "ordered_at": "2025-01-23T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 6709.57
+  },
+  {
+    "order_id": "ORD00236",
+    "customer_id": "CUS0038",
+    "ordered_at": "2025-01-08T13:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 3,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 1514.4
+  },
+  {
+    "order_id": "ORD00237",
+    "customer_id": "CUS0011",
+    "ordered_at": "2025-09-12T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ],
+    "order_total": 8349.63
+  },
+  {
+    "order_id": "ORD00238",
+    "customer_id": "CUS0056",
+    "ordered_at": "2025-04-03T11:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 10387.63
+  },
+  {
+    "order_id": "ORD00239",
+    "customer_id": "CUS0048",
+    "ordered_at": "2025-07-28T15:00:00+00:00",
+    "status": "Pending",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 4992.31
+  },
+  {
+    "order_id": "ORD00240",
+    "customer_id": "CUS0036",
+    "ordered_at": "2025-02-07T11:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 3,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 6651.51
+  },
+  {
+    "order_id": "ORD00241",
+    "customer_id": "CUS0037",
+    "ordered_at": "2025-06-14T14:00:00+00:00",
+    "status": "Returned",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00242",
+    "customer_id": "CUS0040",
+    "ordered_at": "2025-02-01T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 3,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 8678.27
+  },
+  {
+    "order_id": "ORD00243",
+    "customer_id": "CUS0052",
+    "ordered_at": "2025-08-28T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 212.13
+  },
+  {
+    "order_id": "ORD00244",
+    "customer_id": "CUS0001",
+    "ordered_at": "2025-05-09T03:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 4781.87
+  },
+  {
+    "order_id": "ORD00245",
+    "customer_id": "CUS0030",
+    "ordered_at": "2025-02-10T11:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 4833.54
+  },
+  {
+    "order_id": "ORD00246",
+    "customer_id": "CUS0018",
+    "ordered_at": "2025-01-23T23:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00247",
+    "customer_id": "CUS0013",
+    "ordered_at": "2025-11-06T03:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 7968.83
+  },
+  {
+    "order_id": "ORD00248",
+    "customer_id": "CUS0017",
+    "ordered_at": "2025-01-11T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      }
+    ],
+    "order_total": 3203.54
+  },
+  {
+    "order_id": "ORD00249",
+    "customer_id": "CUS0017",
+    "ordered_at": "2025-12-17T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 1391.33
+  },
+  {
+    "order_id": "ORD00250",
+    "customer_id": "CUS0015",
+    "ordered_at": "2025-08-12T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 2172.02
+  },
+  {
+    "order_id": "ORD00251",
+    "customer_id": "CUS0026",
+    "ordered_at": "2025-07-27T03:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 2214.9
+  },
+  {
+    "order_id": "ORD00252",
+    "customer_id": "CUS0046",
+    "ordered_at": "2025-09-06T03:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 2748.63
+  },
+  {
+    "order_id": "ORD00253",
+    "customer_id": "CUS0041",
+    "ordered_at": "2025-05-12T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 2070.6
+  },
+  {
+    "order_id": "ORD00254",
+    "customer_id": "CUS0049",
+    "ordered_at": "2025-09-05T03:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 4242.62
+  },
+  {
+    "order_id": "ORD00255",
+    "customer_id": "CUS0018",
+    "ordered_at": "2025-07-05T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 5973.23
+  },
+  {
+    "order_id": "ORD00256",
+    "customer_id": "CUS0005",
+    "ordered_at": "2025-07-09T22:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 1421.7
+  },
+  {
+    "order_id": "ORD00257",
+    "customer_id": "CUS0044",
+    "ordered_at": "2025-12-20T05:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 3,
+        "unit_price": 1131.16
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00258",
+    "customer_id": "CUS0052",
+    "ordered_at": "2025-05-26T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 1,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 1460.19
+  },
+  {
+    "order_id": "ORD00259",
+    "customer_id": "CUS0002",
+    "ordered_at": "2025-07-25T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 1421.7
+  },
+  {
+    "order_id": "ORD00260",
+    "customer_id": "CUS0053",
+    "ordered_at": "2025-07-01T20:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 1,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 2,
+        "unit_price": 212.13
+      }
+    ],
+    "order_total": 5088.65
+  },
+  {
+    "order_id": "ORD00261",
+    "customer_id": "CUS0011",
+    "ordered_at": "2025-02-09T11:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 1,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 3048.76
+  },
+  {
+    "order_id": "ORD00262",
+    "customer_id": "CUS0016",
+    "ordered_at": "2025-12-10T04:00:00+00:00",
+    "status": "Returned",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00263",
+    "customer_id": "CUS0039",
+    "ordered_at": "2025-03-16T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 1150.52
+  },
+  {
+    "order_id": "ORD00264",
+    "customer_id": "CUS0006",
+    "ordered_at": "2025-08-04T20:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      }
+    ],
+    "order_total": 3671.48
+  },
+  {
+    "order_id": "ORD00265",
+    "customer_id": "CUS0017",
+    "ordered_at": "2025-04-16T23:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 3,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00266",
+    "customer_id": "CUS0053",
+    "ordered_at": "2025-06-02T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 1242.79
+  },
+  {
+    "order_id": "ORD00267",
+    "customer_id": "CUS0040",
+    "ordered_at": "2025-11-28T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 1748.96
+  },
+  {
+    "order_id": "ORD00268",
+    "customer_id": "CUS0010",
+    "ordered_at": "2025-07-20T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 7966.66
+  },
+  {
+    "order_id": "ORD00269",
+    "customer_id": "CUS0006",
+    "ordered_at": "2025-08-02T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 1,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 1734.1
+  },
+  {
+    "order_id": "ORD00270",
+    "customer_id": "CUS0027",
+    "ordered_at": "2025-06-29T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 9887.88
+  },
+  {
+    "order_id": "ORD00271",
+    "customer_id": "CUS0049",
+    "ordered_at": "2025-02-06T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 2912.79
+  },
+  {
+    "order_id": "ORD00272",
+    "customer_id": "CUS0011",
+    "ordered_at": "2025-05-08T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 3258.03
+  },
+  {
+    "order_id": "ORD00273",
+    "customer_id": "CUS0018",
+    "ordered_at": "2025-04-19T22:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 3,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 5920.64
+  },
+  {
+    "order_id": "ORD00274",
+    "customer_id": "CUS0052",
+    "ordered_at": "2025-01-04T05:00:00+00:00",
+    "status": "Returned",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00275",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-07-28T14:00:00+00:00",
+    "status": "Returned",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 1,
+        "unit_price": 1131.16
+      },
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00276",
+    "customer_id": "CUS0004",
+    "ordered_at": "2025-10-08T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 2912.79
+  },
+  {
+    "order_id": "ORD00277",
+    "customer_id": "CUS0024",
+    "ordered_at": "2025-11-21T02:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 2,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00278",
+    "customer_id": "CUS0036",
+    "ordered_at": "2025-08-13T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 2,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 6418.45
+  },
+  {
+    "order_id": "ORD00279",
+    "customer_id": "CUS0015",
+    "ordered_at": "2025-05-16T05:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK014",
+        "quantity": 3,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      }
+    ],
+    "order_total": 7817.11
+  },
+  {
+    "order_id": "ORD00280",
+    "customer_id": "CUS0002",
+    "ordered_at": "2025-04-11T06:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 2172.02
+  },
+  {
+    "order_id": "ORD00281",
+    "customer_id": "CUS0012",
+    "ordered_at": "2025-01-31T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 2912.79
+  },
+  {
+    "order_id": "ORD00282",
+    "customer_id": "CUS0026",
+    "ordered_at": "2025-10-03T17:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      }
+    ],
+    "order_total": 897.66
+  },
+  {
+    "order_id": "ORD00283",
+    "customer_id": "CUS0052",
+    "ordered_at": "2025-04-15T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 8241.42
+  },
+  {
+    "order_id": "ORD00284",
+    "customer_id": "CUS0003",
+    "ordered_at": "2025-05-30T06:00:00+00:00",
+    "status": "Cancelled",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 1,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 3,
+        "unit_price": 305.32
+      }
+    ]
+  },
+  {
+    "order_id": "ORD00285",
+    "customer_id": "CUS0013",
+    "ordered_at": "2025-05-16T19:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 6257.11
+  },
+  {
+    "order_id": "ORD00286",
+    "customer_id": "CUS0034",
+    "ordered_at": "2025-04-01T07:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      },
+      {
+        "product_id": "BK003",
+        "quantity": 2,
+        "unit_price": 1131.16
+      }
+    ],
+    "order_total": 6473.25
+  },
+  {
+    "order_id": "ORD00287",
+    "customer_id": "CUS0019",
+    "ordered_at": "2025-07-19T18:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 2,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 5183.61
+  },
+  {
+    "order_id": "ORD00288",
+    "customer_id": "CUS0017",
+    "ordered_at": "2025-12-20T14:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 3,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 3,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 5130.98
+  },
+  {
+    "order_id": "ORD00289",
+    "customer_id": "CUS0058",
+    "ordered_at": "2025-12-06T15:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 2,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 7165.31
+  },
+  {
+    "order_id": "ORD00290",
+    "customer_id": "CUS0021",
+    "ordered_at": "2025-10-02T09:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 3,
+        "unit_price": 690.2
+      }
+    ],
+    "order_total": 2070.6
+  },
+  {
+    "order_id": "ORD00291",
+    "customer_id": "CUS0024",
+    "ordered_at": "2025-02-10T02:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK007",
+        "quantity": 3,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 3710.91
+  },
+  {
+    "order_id": "ORD00292",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-09-14T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK005",
+        "quantity": 1,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK014",
+        "quantity": 2,
+        "unit_price": 936.02
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 2645.44
+  },
+  {
+    "order_id": "ORD00293",
+    "customer_id": "CUS0007",
+    "ordered_at": "2025-06-19T01:00:00+00:00",
+    "status": "Pending",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK011",
+        "quantity": 3,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 4781.87
+  },
+  {
+    "order_id": "ORD00294",
+    "customer_id": "CUS0018",
+    "ordered_at": "2025-05-25T10:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK009",
+        "quantity": 1,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK007",
+        "quantity": 1,
+        "unit_price": 1236.97
+      }
+    ],
+    "order_total": 1927.17
+  },
+  {
+    "order_id": "ORD00295",
+    "customer_id": "CUS0057",
+    "ordered_at": "2025-09-16T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 2,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 3,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK001",
+        "quantity": 3,
+        "unit_price": 1086.01
+      }
+    ],
+    "order_total": 7948.43
+  },
+  {
+    "order_id": "ORD00296",
+    "customer_id": "CUS0029",
+    "ordered_at": "2025-09-20T00:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK004",
+        "quantity": 1,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK009",
+        "quantity": 2,
+        "unit_price": 690.2
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 3,
+        "unit_price": 710.85
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 3,
+        "unit_price": 187.09
+      }
+    ],
+    "order_total": 4649.48
+  },
+  {
+    "order_id": "ORD00297",
+    "customer_id": "CUS0015",
+    "ordered_at": "2025-04-04T01:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK012",
+        "quantity": 1,
+        "unit_price": 305.32
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 3,
+        "unit_price": 575.26
+      },
+      {
+        "product_id": "BK005",
+        "quantity": 3,
+        "unit_price": 212.13
+      },
+      {
+        "product_id": "BK013",
+        "quantity": 2,
+        "unit_price": 1242.79
+      }
+    ],
+    "order_total": 5153.07
+  },
+  {
+    "order_id": "ORD00298",
+    "customer_id": "CUS0030",
+    "ordered_at": "2025-09-04T12:00:00+00:00",
+    "status": "Completed",
+    "channel": "Mobile App",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 2,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK011",
+        "quantity": 1,
+        "unit_price": 946.67
+      },
+      {
+        "product_id": "BK006",
+        "quantity": 1,
+        "unit_price": 710.85
+      }
+    ],
+    "order_total": 2630.14
+  },
+  {
+    "order_id": "ORD00299",
+    "customer_id": "CUS0021",
+    "ordered_at": "2025-10-03T20:00:00+00:00",
+    "status": "Completed",
+    "channel": "Website",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 3,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 2,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK002",
+        "quantity": 2,
+        "unit_price": 649.07
+      },
+      {
+        "product_id": "BK004",
+        "quantity": 2,
+        "unit_price": 575.26
+      }
+    ],
+    "order_total": 3720.5
+  },
+  {
+    "order_id": "ORD00300",
+    "customer_id": "CUS0032",
+    "ordered_at": "2025-10-24T05:00:00+00:00",
+    "status": "Completed",
+    "channel": "Campus Counter",
+    "items": [
+      {
+        "product_id": "BK008",
+        "quantity": 1,
+        "unit_price": 299.22
+      },
+      {
+        "product_id": "BK015",
+        "quantity": 1,
+        "unit_price": 187.09
+      },
+      {
+        "product_id": "BK010",
+        "quantity": 2,
+        "unit_price": 970.93
+      }
+    ],
+    "order_total": 2428.17
+  }
+]
