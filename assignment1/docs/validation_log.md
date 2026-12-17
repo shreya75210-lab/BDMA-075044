@@ -1,28 +1,27 @@
 # Assignment 1 — Cleaning and Validation Log
 
-The generator creates controlled synthetic data. `outputs/generator_validation.json` records checks run on the generated JSON files before MongoDB import.
+The generator contains controlled, documented quality cases so the cleaning process is visible and reproducible. The source copies are retained as customers_raw.json, products_raw.json and orders_raw.json. Cleaned import data is written to customers.json, products.json and orders.json.
 
-| Check | Rule | Evidence |
+| Issue introduced in raw data | Cleaning action | Recorded evidence |
 |---|---|---|
-| Duplicate IDs | One unique customer_id, product_id and order_id per entity | See generator_validation.json |
-| Required fields | IDs, order date, status, channel and items present | See generator_validation.json |
-| Numeric ranges | Positive product prices and quantities; positive line prices | See generator_validation.json |
-| Allowed domains | Documented status, segment, category and channel values | See generator_validation.json |
-| Valid dates | ISO-8601 date/time values | See generator_validation.json |
-| Customer/product references | Every order customer and line product exists | See generator_validation.json |
-| Order total | Stored total reconciles to sum of line extensions | See generator_validation.json |
+| Duplicate customer, product and order records | Keep the first record for each business identifier | One duplicate removed from each collection |
+| Customer segment spelling variant | Normalise “Post graduate” to “Postgraduate” | Two customer category variants normalised in total |
+| Missing customer segment | Fill explicit “Unknown” label | One value filled |
+| Product category alias | Normalise “Econ” to “Economics” | One alias normalised |
+| Invalid product price | Restore canonical seeded catalogue price for that product ID | One price corrected |
+| Unparseable order date | Exclude the order because its chronology cannot be trusted | One order excluded |
+| Broken customer reference | Exclude the order because the referenced customer does not exist | One order excluded |
+| Zero-quantity order line | Remove invalid line; exclude order if no valid lines remain | One line and one now-empty order excluded |
+| Lowercase sales channel | Normalise “website” to “Website” | One channel value normalised |
 
-## Cleaning policy
+## Before/after counts
 
-The generated source is retained as the reproducible base. If manual edits or imports introduce errors, retain the original files, record the precise rule and correction, then rerun validation. Do not invent cleaning operations. If all checks pass, state that no correction was necessary.
+| Entity | Raw | Clean |
+|---|---:|---:|
+| Customers | 61 | 60 |
+| Products | 16 | 15 |
+| Orders | 301 | 297 |
 
-## MongoDB execution evidence to complete
+The generator's validation JSON reports zero remaining duplicate keys, missing required order fields, broken customer/product references, invalid quantities/prices and order-total mismatches. MongoDB-side checks are separately executed through the GitHub Actions workflow and recorded in outputs/mongosh_results.txt.
 
-- Execution date/time: **fill after running mongosh**
-- MongoDB version: **fill after running mongosh**
-- Imported document counts: **fill after running mongoimport**
-- MongoDB validation outputs/screenshots: **save under outputs/screenshots/**
-
-## Generator check results
-
-The reproducible Python generator was executed while building this package. See [generator_validation.json](../outputs/generator_validation.json) for actual counts and checks. MongoDB-side checks still need to be run in mongosh after import.
+Do not claim MongoDB validation until the workflow transcript exists and has passed.
