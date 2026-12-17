@@ -1,0 +1,34 @@
+id,name,fullName,previousNames,type,direction,placeName,countryId,latitude,longitude,length,turns,totalRacesHeld
+austin,Americas,Circuit of the Americas,,RACE,ANTI_CLOCKWISE,Austin,united-states-of-america,30.132778,-97.641111,5.513,20,14
+bahrain,Bahrain,Bahrain International Circuit,,RACE,CLOCKWISE,Sakhir,bahrain,26.0325,50.510556,5.412,15,22
+baku,Baku,Baku City Circuit,,STREET,ANTI_CLOCKWISE,Baku,azerbaijan,40.3725,49.853333,6.003,20,10
+catalunya,Catalunya,Circuit de Barcelona-Catalunya,Circuit de Catalunya,RACE,CLOCKWISE,Montmeló,spain,41.57,2.261111,4.657,14,36
+hockenheimring,Hockenheimring,Hockenheimring,,RACE,CLOCKWISE,Hockenheim,germany,49.327778,8.565833,4.574,17,37
+hungaroring,Hungaroring,Hungaroring,,RACE,CLOCKWISE,Budapest,hungary,47.582222,19.251111,4.381,14,41
+imola,Enzo e Dino Ferrari,Autodromo Internazionale Enzo e Dino Ferrari,Autodromo di Imola;Autodromo Dino Ferrari,RACE,ANTI_CLOCKWISE,Imola,italy,44.341111,11.713333,4.909,19,32
+interlagos,José Carlos Pace,Autódromo José Carlos Pace,Autódromo de Interlagos,RACE,ANTI_CLOCKWISE,São Paulo,brazil,-23.701111,-46.697222,4.309,15,43
+istanbul,İstanbul Park,TOSFED İstanbul Park,İstanbul Park,RACE,ANTI_CLOCKWISE,Istanbul,turkey,40.951667,29.405,5.338,14,9
+jeddah,Jeddah,Jeddah Corniche Circuit,,STREET,ANTI_CLOCKWISE,Jeddah,saudi-arabia,21.543333,39.172778,6.174,27,5
+las-vegas,Las Vegas,Las Vegas Street Circuit,,STREET,ANTI_CLOCKWISE,Las Vegas,united-states-of-america,36.175,-115.136389,6.201,17,4
+lusail,Lusail,Lusail International Circuit,,RACE,CLOCKWISE,Lusail,qatar,25.49,51.454167,5.419,16,5
+madring,Madring,Circuito de Madring,,STREET,CLOCKWISE,Madrid,spain,40.465278,-3.615278,5.416,22,1
+marina-bay,Marina Bay,Marina Bay Street Circuit,,STREET,ANTI_CLOCKWISE,Singapore,singapore,1.291531,103.86385,4.927,19,17
+melbourne,Albert Park,Albert Park Circuit,,STREET,CLOCKWISE,Melbourne,australia,-37.849722,144.968333,5.278,14,29
+mexico-city,Hermanos Rodríguez,Autódromo Hermanos Rodríguez,Autódromo Magdalena Mixhuca,RACE,CLOCKWISE,Mexico City,mexico,19.404197,-99.088747,4.304,17,26
+miami,Miami,Miami International Autodrome,,STREET,ANTI_CLOCKWISE,Miami Gardens,united-states-of-america,25.958056,-80.238889,5.412,19,5
+monaco,Monaco,Circuit de Monaco,,STREET,CLOCKWISE,Monte Carlo,monaco,43.734722,7.420556,3.337,19,72
+montreal,Gilles Villeneuve,Circuit Gilles Villeneuve,Île Notre-Dame Circuit,STREET,CLOCKWISE,Montreal,canada,45.500578,-73.522461,4.361,14,45
+monza,Monza,Autodromo Nazionale Monza,,RACE,CLOCKWISE,Monza,italy,45.620556,9.289444,5.793,11,76
+mugello,Mugello,Autodromo Internazionale del Mugello,,RACE,CLOCKWISE,Scarperia e San Piero,italy,43.9975,11.371944,5.245,15,1
+nurburgring,Nürburgring,Nürburgring,,RACE,CLOCKWISE,Nürburg,germany,50.335556,6.9475,5.148,15,41
+paul-ricard,Paul Ricard,Circuit Paul Ricard,,RACE,CLOCKWISE,Le Castellet,france,43.250556,5.791667,5.842,15,18
+portimao,Portimão,Algarve International Circuit,,RACE,CLOCKWISE,Portimão,portugal,37.221944,-8.629444,4.653,15,2
+sepang,Sepang,Sepang International Circuit,,RACE,CLOCKWISE,Sepang,malaysia,2.760556,101.7375,5.543,15,20
+shanghai,Shanghai,Shanghai International Circuit,,RACE,CLOCKWISE,Shanghai,china,31.338889,121.219722,5.451,16,19
+silverstone,Silverstone,Silverstone Circuit,,RACE,CLOCKWISE,Silverstone,united-kingdom,52.078611,-1.016944,5.891,18,61
+sirius,Sirius,Sirius Autodrom,Sochi International Street Circuit;Sochi Olympic Park Circuit;Sochi Autodrom,ROAD,CLOCKWISE,Sirius,russia,43.410278,39.968271,5.848,18,8
+spa-francorchamps,Spa-Francorchamps,Circuit de Spa-Francorchamps,,RACE,CLOCKWISE,Spa,belgium,50.437222,5.971389,7.004,19,59
+spielberg,Red Bull Ring,Red Bull Ring,Österreichring;A1-Ring,RACE,CLOCKWISE,Spielberg,austria,47.219722,14.764722,4.326,10,40
+suzuka,Suzuka,Suzuka Circuit,,RACE,CLOCKWISE,Suzuka,japan,34.843056,136.540556,5.807,18,36
+yas-marina,Yas Marina,Yas Marina Circuit,,RACE,ANTI_CLOCKWISE,Abu Dhabi,united-arab-emirates,24.467222,54.603056,5.281,16,18
+zandvoort,Zandvoort,Circuit Zandvoort,Circuit Park Zandvoort,RACE,CLOCKWISE,Zandvoort,netherlands,52.388819,4.540922,4.259,14,36
