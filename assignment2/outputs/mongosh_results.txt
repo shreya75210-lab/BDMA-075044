@@ -16,60 +16,80 @@
   {
     units: 75,
     customer_id: 'EC0455',
+    segment: 'Regular',
+    region: 'Central',
     distinct_invoices: 8,
     revenue_inr: 331642.71
   },
   {
     units: 46,
     customer_id: 'EC0030',
+    segment: 'New',
+    region: 'Central',
     distinct_invoices: 6,
     revenue_inr: 228576.26
   },
   {
     units: 51,
     customer_id: 'EC0063',
+    segment: 'Regular',
+    region: 'East',
     distinct_invoices: 5,
     revenue_inr: 212873.45
   },
   {
     units: 49,
     customer_id: 'EC0120',
+    segment: 'Regular',
+    region: 'Central',
     distinct_invoices: 6,
     revenue_inr: 207500.56
   },
   {
     units: 55,
     customer_id: 'EC0019',
+    segment: 'Regular',
+    region: 'Central',
     distinct_invoices: 7,
     revenue_inr: 204958.38
   },
   {
     units: 56,
     customer_id: 'EC0472',
+    segment: 'Premium',
+    region: 'North',
     distinct_invoices: 10,
     revenue_inr: 199292.93
   },
   {
     units: 47,
     customer_id: 'EC0086',
+    segment: 'New',
+    region: 'East',
     distinct_invoices: 7,
     revenue_inr: 196401.43
   },
   {
     units: 56,
     customer_id: 'EC0087',
+    segment: 'Premium',
+    region: 'East',
     distinct_invoices: 6,
     revenue_inr: 193093.85
   },
   {
     units: 46,
     customer_id: 'EC0156',
+    segment: 'Premium',
+    region: 'West',
     distinct_invoices: 4,
     revenue_inr: 192953.73
   },
   {
     units: 57,
     customer_id: 'EC0209',
+    segment: 'Premium',
+    region: 'East',
     distinct_invoices: 7,
     revenue_inr: 191042.66
   }
@@ -92,121 +112,121 @@
 === BP2: TOP PRODUCTS ===
 [
   {
+    product_id: 'P036',
     product_name: 'Kitchen Product 36',
     category: 'Kitchen',
-    product_id: 'P036',
     distinct_invoices: 58,
     units_sold: 178,
     revenue_inr: 1219349.54
   },
   {
+    product_id: 'P003',
     product_name: 'Electronics Product 03',
     category: 'Electronics',
-    product_id: 'P003',
     distinct_invoices: 44,
     units_sold: 147,
     revenue_inr: 1142815.92
   },
   {
+    product_id: 'P060',
     product_name: 'Kitchen Product 60',
     category: 'Kitchen',
-    product_id: 'P060',
     distinct_invoices: 55,
     units_sold: 174,
     revenue_inr: 1111189.2
   },
   {
+    product_id: 'P054',
     product_name: 'Kitchen Product 54',
     category: 'Kitchen',
-    product_id: 'P054',
     distinct_invoices: 53,
     units_sold: 144,
     revenue_inr: 1092171.92
   },
   {
+    product_id: 'P001',
     product_name: 'Home Product 01',
     category: 'Home',
-    product_id: 'P001',
     distinct_invoices: 51,
     units_sold: 152,
     revenue_inr: 1059357.15
   },
   {
+    product_id: 'P009',
     product_name: 'Electronics Product 09',
     category: 'Electronics',
-    product_id: 'P009',
     distinct_invoices: 51,
     units_sold: 147,
     revenue_inr: 998130.02
   },
   {
+    product_id: 'P050',
     product_name: 'Beauty Product 50',
     category: 'Beauty',
-    product_id: 'P050',
     distinct_invoices: 51,
     units_sold: 163,
     revenue_inr: 929008.06
   },
   {
+    product_id: 'P014',
     product_name: 'Beauty Product 14',
     category: 'Beauty',
-    product_id: 'P014',
     distinct_invoices: 60,
     units_sold: 180,
     revenue_inr: 928067.66
   },
   {
+    product_id: 'P052',
     product_name: 'Fashion Product 52',
     category: 'Fashion',
-    product_id: 'P052',
     distinct_invoices: 48,
     units_sold: 129,
     revenue_inr: 866622.07
   },
   {
+    product_id: 'P029',
     product_name: 'Fitness Product 29',
     category: 'Fitness',
-    product_id: 'P029',
     distinct_invoices: 43,
     units_sold: 125,
     revenue_inr: 863071.54
   },
   {
+    product_id: 'P024',
     product_name: 'Kitchen Product 24',
     category: 'Kitchen',
-    product_id: 'P024',
     distinct_invoices: 46,
     units_sold: 133,
     revenue_inr: 852073.02
   },
   {
+    product_id: 'P028',
     product_name: 'Fashion Product 28',
     category: 'Fashion',
-    product_id: 'P028',
     distinct_invoices: 56,
     units_sold: 174,
     revenue_inr: 845917.87
   },
   {
+    product_id: 'P019',
     product_name: 'Home Product 19',
     category: 'Home',
-    product_id: 'P019',
     distinct_invoices: 44,
     units_sold: 127,
     revenue_inr: 842735.84
   },
   {
+    product_id: 'P012',
     product_name: 'Kitchen Product 12',
     category: 'Kitchen',
-    product_id: 'P012',
     distinct_invoices: 49,
     units_sold: 157,
     revenue_inr: 830920.85
   },
   {
+    product_id: 'P046',
     product_name: 'Fashion Product 46',
     category: 'Fashion',
-    product_id: 'P046',
     distinct_invoices: 45,
     units_sold: 138,
     revenue_inr: 826411.66

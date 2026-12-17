@@ -33,6 +33,25 @@
 
 === BASIC QUERIES ===
 Q1 completed orders: 240
+Q1b orders by status:
+[
+  {
+    _id: 'Completed',
+    orders: 240
+  },
+  {
+    _id: 'Cancelled',
+    orders: 23
+  },
+  {
+    _id: 'Returned',
+    orders: 18
+  },
+  {
+    _id: 'Pending',
+    orders: 16
+  }
+]
 Q2 recent completed orders:
 [
   {
