@@ -1,0 +1,141 @@
+{
+  "query_id": "BP2_Q2_pit_stop_service_by_circuit",
+  "collection": "pit_stops",
+  "business_problem": "Pit-Stop Service Efficiency",
+  "pipeline": [
+    {
+      "$match": {
+        "timeMillis": {
+          "$gt": 0
+        },
+        "raceId": {
+          "$type": "number"
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "races",
+        "localField": "raceId",
+        "foreignField": "id",
+        "as": "race"
+      }
+    },
+    {
+      "$unwind": "$race"
+    },
+    {
+      "$lookup": {
+        "from": "circuits",
+        "localField": "race.circuitId",
+        "foreignField": "id",
+        "as": "circuit"
+      }
+    },
+    {
+      "$unwind": "$circuit"
+    },
+    {
+      "$group": {
+        "_id": {
+          "circuitId": "$race.circuitId",
+          "circuitName": "$circuit.name",
+          "circuitType": "$race.circuitType"
+        },
+        "pitStopCount": {
+          "$sum": 1
+        },
+        "raceIds": {
+          "$addToSet": "$raceId"
+        },
+        "driverIds": {
+          "$addToSet": "$driverId"
+        },
+        "avgDurationMillis": {
+          "$avg": "$timeMillis"
+        },
+        "maxDurationMillis": {
+          "$max": "$timeMillis"
+        },
+        "over30Seconds": {
+          "$sum": {
+            "$cond": [
+              {
+                "$gt": [
+                  "$timeMillis",
+                  30000
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$match": {
+        "pitStopCount": {
+          "$gte": 50
+        }
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "circuitId": "$_id.circuitId",
+        "circuitName": "$_id.circuitName",
+        "circuitType": "$_id.circuitType",
+        "pitStopCount": 1,
+        "racesInSample": {
+          "$size": "$raceIds"
+        },
+        "driversInSample": {
+          "$size": "$driverIds"
+        },
+        "stopsPerRace": {
+          "$round": [
+            {
+              "$divide": [
+                "$pitStopCount",
+                {
+                  "$size": "$raceIds"
+                }
+              ]
+            },
+            2
+          ]
+        },
+        "averageStopSeconds": {
+          "$round": [
+            {
+              "$divide": [
+                "$avgDurationMillis",
+                1000
+              ]
+            },
+            3
+          ]
+        },
+        "longestStopSeconds": {
+          "$round": [
+            {
+              "$divide": [
+                "$maxDurationMillis",
+                1000
+              ]
+            },
+            3
+          ]
+        },
+        "stopsOver30Seconds": "$over30Seconds"
+      }
+    },
+    {
+      "$sort": {
+        "averageStopSeconds": 1,
+        "pitStopCount": -1
+      }
+    }
+  ]
+}
