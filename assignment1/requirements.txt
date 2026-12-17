@@ -1,1 +1,1 @@
-# Standard library only; no third-party package is required to generate the dataset.
+# Uses Python standard library only.
