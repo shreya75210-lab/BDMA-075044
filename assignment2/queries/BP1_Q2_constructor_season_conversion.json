@@ -1,0 +1,189 @@
+{
+  "query_id": "BP1_Q2_constructor_season_conversion",
+  "collection": "qualifying_results",
+  "business_problem": "Qualifying-to-Race Performance",
+  "pipeline": [
+    {
+      "$match": {
+        "positionNumber": {
+          "$gt": 0
+        },
+        "driverId": {
+          "$type": "string"
+        },
+        "raceId": {
+          "$type": "number"
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "race_results",
+        "let": {
+          "raceKey": "$raceId",
+          "driverKey": "$driverId"
+        },
+        "pipeline": [
+          {
+            "$match": {
+              "$expr": {
+                "$and": [
+                  {
+                    "$eq": [
+                      "$raceId",
+                      "$$raceKey"
+                    ]
+                  },
+                  {
+                    "$eq": [
+                      "$driverId",
+                      "$$driverKey"
+                    ]
+                  },
+                  {
+                    "$gt": [
+                      "$positionNumber",
+                      0
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "$project": {
+              "_id": 0,
+              "raceId": 1,
+              "year": 1,
+              "driverId": 1,
+              "constructorId": 1,
+              "positionNumber": 1,
+              "points": 1
+            }
+          }
+        ],
+        "as": "race"
+      }
+    },
+    {
+      "$unwind": "$race"
+    },
+    {
+      "$project": {
+        "year": "$year",
+        "constructorId": "$race.constructorId",
+        "qualifyingPosition": "$positionNumber",
+        "finishPosition": "$race.positionNumber",
+        "positionsGained": {
+          "$subtract": [
+            "$positionNumber",
+            "$race.positionNumber"
+          ]
+        },
+        "isPodium": {
+          "$lte": [
+            "$race.positionNumber",
+            3
+          ]
+        }
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "year": "$year",
+          "constructorId": "$constructorId"
+        },
+        "classifiedFinishes": {
+          "$sum": 1
+        },
+        "avgQualifyingPosition": {
+          "$avg": "$qualifyingPosition"
+        },
+        "avgFinishPosition": {
+          "$avg": "$finishPosition"
+        },
+        "avgPositionsGained": {
+          "$avg": "$positionsGained"
+        },
+        "podiums": {
+          "$sum": {
+            "$cond": [
+              "$isPodium",
+              1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$match": {
+        "classifiedFinishes": {
+          "$gte": 5
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "constructors",
+        "localField": "_id.constructorId",
+        "foreignField": "id",
+        "as": "constructor"
+      }
+    },
+    {
+      "$unwind": "$constructor"
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "year": "$_id.year",
+        "constructorId": "$_id.constructorId",
+        "constructorName": "$constructor.name",
+        "classifiedFinishes": 1,
+        "avgQualifyingPosition": {
+          "$round": [
+            "$avgQualifyingPosition",
+            2
+          ]
+        },
+        "avgFinishPosition": {
+          "$round": [
+            "$avgFinishPosition",
+            2
+          ]
+        },
+        "avgPositionsGained": {
+          "$round": [
+            "$avgPositionsGained",
+            2
+          ]
+        },
+        "podiums": 1,
+        "podiumConversionPct": {
+          "$round": [
+            {
+              "$multiply": [
+                {
+                  "$divide": [
+                    "$podiums",
+                    "$classifiedFinishes"
+                  ]
+                },
+                100
+              ]
+            },
+            2
+          ]
+        }
+      }
+    },
+    {
+      "$sort": {
+        "year": 1,
+        "avgPositionsGained": -1
+      }
+    }
+  ]
+}
