@@ -1,7 +1,21 @@
-# Assignment 2 Data
+# Assignment 2 Data — F1DB 2015–2026
 
-This is a second, independent, reproducible synthetic Indian e-commerce dataset (not the campus-bookstore dataset used in Assignment 1). From repository root run python assignment2/src/generate_data.py.
+The `raw/` folder contains the nine CSV collections from the processed 2015–2026 F1DB subset. They match the collection set and records used by the reference assignment.
 
-The script writes customer and product dimensions, raw source invoice lines and a cleaned JSON Lines/CSV sales collection. Seed 75210. Synthetic quality issues are deliberately injected and counted: exact duplicates, cancellations, return/zero-quantity lines, invalid dates/prices and a small number of broken product references. The cleaning rules and before/after evidence are recorded in outputs/quality_report.json. Missing customer identifiers are retained for product-level analysis but excluded from customer-level analysis.
+**Primary source:** [F1DB](https://github.com/f1db/f1db), release v2026.23.0, CC BY 4.0.  
+**Processed subset mirror:** [FORE-BDMA-F1-Performance-Analytics](https://github.com/YashAhlawat07/FORE-BDMA-F1-Performance-Analytics/tree/main/data/processed/2015-2026).
 
-No real business or personal data is included. All values are clearly labelled synthetic.
+| Collection | Source CSV | Rows |
+|---|---|---:|
+| circuits | f1db-circuits.csv | 33 |
+| constructors | f1db-constructors.csv | 23 |
+| drivers | f1db-drivers.csv | 59 |
+| constructor_standings | f1db-races-constructor-standings.csv | 2,599 |
+| driver_standings | f1db-races-driver-standings.csv | 5,364 |
+| pit_stops | f1db-races-pit-stops.csv | 9,117 |
+| qualifying_results | f1db-races-qualifying-results.csv | 5,190 |
+| race_results | f1db-races-race-results.csv | 5,207 |
+| races | f1db-races.csv | 256 |
+| **Total** | | **27,848** |
+
+The CSVs are retained unchanged. Run `python assignment2/scripts/prepare_f1_data.py` from repository root to create the dataset profile and validate duplicate business keys and reference relationships before import. `scripts/import_datasets.py` loads all nine collections into `F1_analytics_2015-2026`, parsing numeric and boolean fields into native values.
