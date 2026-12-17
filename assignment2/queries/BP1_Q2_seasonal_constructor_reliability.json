@@ -6,8 +6,7 @@
   "pipeline": [
     {"$match": {
       "year": {"$gte": 2015, "$lte": 2026},
-      "constructorId": {"$type": "string"},
-      "positionText": {"$type": "string"}
+      "constructorId": {"$type": "string"}
     }},
     {"$project": {
       "year": 1,

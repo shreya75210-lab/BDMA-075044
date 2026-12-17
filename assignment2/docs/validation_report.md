@@ -34,7 +34,7 @@ The complete profile, status distribution, missing-value counts, duplicate-key c
 - Null Grand Prix points are treated as zero only when summing points.
 - Null finishing positions are not converted to zero.
 - DNS and DNP are excluded from actual-start denominators.
-- DNF, DSQ and NC remain separate outcomes.
+- DNF, DSQ and NC remain separate outcomes. After CSV type conversion, numeric classified-position values in `positionText` remain numeric while status labels remain strings; pipelines compare the status labels without filtering out numeric finish rows.
 - BP2 excludes driver-constructor-season combinations with zero actual starts before calculating the team point share.
 - Constructor and driver names are joined from their master collections; the source IDs remain the grouping keys.
 

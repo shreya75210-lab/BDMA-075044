@@ -89,8 +89,7 @@ showResults("BP1 Q1 — Overall Constructor Reliability (minimum 100 starts)", o
 const seasonalReliability = [
   {$match: {
     year: {$gte: 2015, $lte: 2026},
-    constructorId: {$type: "string"},
-    positionText: {$type: "string"}
+    constructorId: {$type: "string"}
   }},
   {$project: {
     year: 1,
