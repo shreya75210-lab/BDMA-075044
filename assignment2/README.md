@@ -3,69 +3,51 @@
 **Marks:** 15 · **Format:** Individual  
 **Student:** Shreya Khandelwal · **Roll number:** 075044
 
-## Dataset and provenance
+## Dataset
 
-This assignment uses **Online Retail**, published by the UCI Machine Learning Repository. It contains transaction line items for a UK-based online retailer from 1 December 2010 to 9 December 2011. UCI reports 541,909 instances and lists a CC BY 4.0 licence. Dataset page: https://archive.ics.uci.edu/dataset/352/online+retail. Citation: Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33.
+A reproducible, synthetic Indian e-commerce invoice-line dataset generated with seed 75210. This differs from Assignment 1's campus bookstore domain. The generated dataset is transparent and contains no real customer data. It includes 500 customer master records, 60 products and 1,200 generated invoice numbers. One record is one SKU line within an invoice, not a complete order.
 
-The raw workbook is not committed here. Download it from UCI and save it locally as `assignment2/data/Online Retail.xlsx`. Record download date and exact source file version in your final report.
+Run from repository root:
 
-One source row is an **invoice line**, not a complete invoice. A single invoice may contain several stock-code lines, and a customer may place many invoices. Count distinct invoice numbers for order frequency; do not count line rows as orders.
+    python assignment2/src/generate_data.py
+    python assignment2/src/analyse_data.py
 
-## Business Problem 1 — Customer repeat-purchase and revenue concentration
+This creates raw data, customer/product dimensions, cleaned JSON Lines, a quality report and independent analysis results.
 
-- **Stakeholder:** CRM / customer-retention manager.
-- **Decision:** Which customers should be prioritised for retention attention based on repeat purchasing and sales value?
-- **Population:** Non-cancelled sales invoice lines with valid dates, positive quantities, non-negative unit prices and a non-missing CustomerID.
-- **Period:** Full UCI observation window (2010-12-01 to 2011-12-09).
-- **Metrics:** Distinct invoices per customer, sum of line revenue (Quantity × UnitPrice), units purchased and revenue concentration.
-- **Limitations:** No marketing costs, customer acquisition dates or churn reasons are provided. This is descriptive segmentation, not proof that a retention campaign causes future sales.
+## Business problems
 
-## Business Problem 2 — Product and monthly sales contribution
+### BP1 — Customer repeat-purchase and revenue concentration
+**Stakeholder:** CRM manager. **Decision:** identify customers for retention attention based on distinct invoice frequency and sales value. The pipeline groups line items by customer and uses addToSet on invoice number; it does not mistake line count for order count. Missing customer IDs are excluded from BP1 only.
 
-- **Stakeholder:** Merchandising / inventory manager.
-- **Decision:** Which products and periods merit range, replenishment and promotional review?
-- **Population:** Non-cancelled sales lines with valid identifiers/dates, positive quantity and non-negative unit price.
-- **Period:** Full UCI observation window.
-- **Metrics:** Product revenue, units sold, distinct invoices and monthly revenue/invoice counts.
-- **Limitations:** Sales value is not profit. Product cost, stock availability, returns-processing costs and promotional spend are absent. Monthly patterns are descriptive and should not be extrapolated without further data.
+### BP2 — Product/category and monthly sales contribution
+**Stakeholder:** Merchandising/inventory manager. **Decision:** prioritise SKUs/categories and review monthly sales patterns. Metrics are units, distinct invoices and sales value in INR. Missing customer IDs do not prevent product-level analysis. Sales value is not profit because cost data is unavailable.
 
-## Preparation and quality controls
+## Data-quality and cleaning evidence
+The generator intentionally injects documented teaching-quality issues. It removes exact duplicate line IDs, cancellation invoices, invalid dates, non-positive quantities, negative prices and lines with product IDs absent from the catalogue. Missing customer IDs are retained for sales totals but excluded from customer-level calculations. outputs/quality_report.json gives actual before/after counts and post-cleaning checks.
 
-`src/prepare_data.py` loads the source workbook (or a CSV conversion), normalises names and types, records duplicates, missing customer IDs, invalid dates, invalid quantity/price values and cancellation invoice rows, then creates a clean sales-analysis extract. Missing CustomerIDs are retained in product/revenue totals but excluded from customer-level BP1. Cancellation invoices (InvoiceNo beginning with C), non-positive quantities and invalid rows are excluded from the defined sales population. The quality report records before/after counts; no values are fabricated to fill unknown customer IDs.
+## MongoDB setup
 
-## Setup
+Requires Python 3.10+, MongoDB 7.0+, mongoimport and mongosh. From repository root:
 
-Python 3.10+:
+    python assignment2/src/generate_data.py
+    python assignment2/src/analyse_data.py
+    mongoimport --db bdma_a2 --collection customers --file assignment2/data/customers.json --jsonArray
+    mongoimport --db bdma_a2 --collection products --file assignment2/data/products.json --jsonArray
+    mongoimport --db bdma_a2 --collection sales_lines --file assignment2/data/sales_lines.jsonl
+    mongosh "mongodb://localhost:27017/bdma_a2" assignment2/mongosh/assignment2.js
 
-```bash
-python -m venv .venv
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-# macOS/Linux: source .venv/bin/activate
-pip install -r assignment2/requirements.txt
-```
+Never commit a connection string or other credentials.
 
-Download the workbook from the UCI page above to `assignment2/data/Online Retail.xlsx`, then run from the repository root:
+## Results
 
-```bash
-python assignment2/src/prepare_data.py
-mongoimport --db bdma_a2 --collection retail_lines --file assignment2/data/retail_lines.jsonl
-mongosh "mongodb://localhost:27017/bdma_a2" assignment2/mongosh/assignment2.js
-```
+The deterministic cleaning process produces 2,847 clean sales invoice lines across 1,151 distinct invoices, with total sales value of ₹31,586,676.09. The customer-level population is 452 buyers; 322 (71.24%) have at least two distinct invoices. Top customer EC0455 has 8 invoices and ₹331,642.71 sales value. Kitchen is the leading category at ₹6,447,930.25 (20.41%); the top SKU is Kitchen Product 36 (P036) at ₹1,219,349.54. The peak month in the synthetic year is July 2025 at ₹3,151,573.23.
 
-For Atlas, configure credentials outside the repository. Never commit a connection string.
+See docs/business_problems.md for stakeholder framing, results, recommendations, query stage explanations and limitations. Actual query results are captured in outputs/mongosh_results.txt by the MongoDB 7.0 GitHub Actions validation workflow.
 
-## Query design and verification
+## Limitations
 
-`mongosh/assignment2.js` contains separate pipelines for BP1 customer frequency/value, customer repeat-purchase segments, BP2 product contribution and monthly trends. It counts distinct invoices using `$addToSet`, not invoice-line rows. The source-reconciliation section prints imported line count and revenue sum so pipeline totals can be checked against the cleaned extract.
-
-## Results and submission evidence
-
-Do not invent outcome numbers. The actual output depends on the downloaded source workbook and the cleaning population defined above. After executing the scripts, add:
-- `outputs/quality_report.json` generated by the preparation script;
-- real MongoDB outputs for BP1/BP2 and any reconciliation checks;
-- screenshots under `outputs/screenshots/`;
-- a final written interpretation using those actual figures, including denominator/units and limitations.
+The dataset is synthetic and is not evidence about a real retailer. Sales value is a revenue proxy, not gross profit. No causal claims are made. Customer repeat behaviour and monthly peaks are characteristics of a fixed-seed teaching generator, not market benchmarks.
 
 ## AI disclosure
 
-An AI assistant was used to help outline the analysis, draft data-preparation code, MongoDB pipelines and documentation. The student must download and verify the source, execute all steps, inspect results, write/adapt the final interpretations and be able to explain the code and limitations.
+An AI assistant helped draft the generator, cleaning logic, queries and initial report text. The student must review the work, run and explain it, and remain answerable for each metric and business recommendation.
