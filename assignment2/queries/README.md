@@ -1,26 +1,51 @@
-# MongoDB Aggregation Pipelines
+# Assignment 2 — MongoDB aggregation pipelines
 
-Each JSON file is a Compass-ready wrapper with metadata and a pipeline array. In MongoDB Compass Aggregations, import only the array contained in pipeline.
+All three analyses use the shared F1DB 2015–2026 dataset in the `F1_analytics_2015-2026` database. Each JSON file is a metadata wrapper. In MongoDB Compass, choose the collection named in the wrapper and import only its `pipeline` array.
 
-| Query file | Starting collection | Business question |
+| Query | Starting collection | Business question |
 |---|---|---|
-| BP1_Q1_driver_qualifying_to_race.json | qualifying_results | Driver/constructor qualifying-to-race conversion over the full period |
-| BP1_Q2_constructor_season_conversion.json | qualifying_results | Constructor qualifying conversion by season |
-| BP2_Q1_pit_stop_service_by_circuit_type.json | pit_stops | Pit-stop duration/frequency by circuit type and constructor |
-| BP2_Q2_pit_stop_service_by_circuit.json | pit_stops | Pit-stop duration/frequency by circuit |
+| `BP1_Q1_overall_constructor_reliability.json` | `race_results` | Which constructors have the highest and lowest DNF rates across the full period? |
+| `BP1_Q2_seasonal_constructor_reliability.json` | `race_results` | How does DNF rate vary by constructor and season? |
+| `BP2_Q1_leading_driver_points_concentration.json` | `race_results` | How dependent is each constructor-season's Grand Prix points total on its leading participating driver? |
 
-## How the pipelines work
+## Pipeline design and stage logic
 
-### BP1 Q1 — Driver conversion
-$match selects numeric qualifying positions. A correlated $lookup matches the same raceId + driverId in race_results and requires a numeric classified finish. $project calculates qualifying-minus-finish places gained. $group computes averages, podiums and points by driver/constructor. Two lookups append driver and constructor names.
+### BP1 Q1 — Overall constructor reliability
 
-### BP1 Q2 — Constructor-season conversion
-Uses the same matched qualifying/race observations, but groups by year and race constructor. The five-finish minimum filters tiny samples before constructor names and conversion metrics are projected.
+1. `$set` converts each race-result status into numeric flags for an actual start, DNF, DSQ, NC and classified finish.
+2. `$group` rolls these flags up by constructor, avoiding repeated conditional expressions inside every accumulator.
+3. `$match` keeps constructors with at least 100 actual starts.
+4. A correlated `$lookup` retrieves the constructor name and nationality.
+5. `$set` calculates DNF and classified-finish percentages; `$project` creates the final readable output.
 
-### BP2 Q1 — Circuit type and constructor
-pit_stops is joined to races by raceId. Stops are grouped by circuitType and constructor, using distinct race and driver sets for denominator counts. Duration milliseconds are converted into seconds. The constructor lookup adds a readable name.
+### BP1 Q2 — Seasonal constructor reliability
 
-### BP2 Q2 — Circuit-level service profile
-Pit stops join to races, then to circuits. The group is by circuit identity/name/type; the output includes count, unique races/drivers, stops per race and duration metrics.
+1. `$match` restricts the analysis to the 2015–2026 window and records with the required grouping fields.
+2. `$project` creates status flags before aggregation.
+3. `$group` calculates constructor-season counts and status totals.
+4. A minimum of 20 actual starts is applied before calculating the rate.
+5. `$setWindowFields` with `$rank` ranks constructors within each season by DNF rate and start volume.
+6. A correlated `$lookup` adds constructor names.
 
-All four pipelines are also embedded in assignment2/mongosh/assignment2.js and run automatically in MongoDB 7.0 by GitHub Actions. The JSON and script versions should be kept in sync when changes are made.
+### BP2 Q1 — Leading-driver points concentration
+
+1. `$project` replaces null Grand Prix points with zero and flags DNS/DNP rows as non-starts.
+2. The first `$group` aggregates points and actual starts for each driver-constructor-season combination.
+3. `$match` removes drivers with no actual start for that constructor-season.
+4. The second `$group` builds team totals and uses MongoDB's `$top` accumulator twice to identify the highest- and lowest-scoring participating drivers.
+5. `$match` retains teams with at least 30 starts and at least two participating drivers.
+6. Two `$lookup` stages add constructor and leading-driver names. `$set` calculates leading-driver points share and the points gap.
+
+## Definitions applied consistently
+
+- Actual starts exclude statuses `DNS` and `DNP`.
+- DNF, DSQ and NC remain separate status categories. A DNF is not assumed to be a mechanical failure.
+- DNF rate = DNF count ÷ actual starts × 100.
+- Classified-finish rate = records with a numeric finishing position ÷ actual starts × 100.
+- Driver points are summed from Grand Prix race results only; null points count as zero. Sprint points are not included.
+- A participating driver has at least one actual start for that constructor in that season.
+- Leading-driver share = leading participating driver's GP points ÷ team GP points × 100. It is null when team GP points are zero.
+- The BP2 team denominator includes points and starts from participating drivers only.
+- Driver ID is the deterministic tie-breaker when two drivers have equal points.
+
+The runnable versions are also in `assignment2/mongosh/assignment2.js`. The GitHub Actions workflow executes the script against MongoDB 7.0 and records the actual output in `assignment2/outputs/mongosh_results.txt`.

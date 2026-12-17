@@ -1,69 +1,26 @@
-# Assignment 2 — Business Problems, Results and Recommendations
+# Assignment 2 — Findings and Interpretation
 
-The results below come from the reproducible fixed-seed data and independent Python aggregation in src/analyse_data.py. The MongoDB queries in mongosh/assignment2.js run equivalent groupings after import. MongoDB execution evidence is written to outputs/mongosh_results.txt by GitHub Actions.
+This page summarises the outputs produced by the MongoDB pipelines. The source data and validation profile are documented in `dataset_profile.json`; the full MongoDB execution transcript is `mongosh_results.txt`.
 
-## Dataset and validation
+## BP1 — Constructor Reliability Risk
 
-This is a synthetic Indian e-commerce invoice-line dataset, generated using seed 75210 (not a real retailer dataset). The raw file contains 3,012 invoice-line rows across 500 customer master records and 60 product records. Cleaning removed 18 exact duplicate rows, 123 cancellation lines, 4 invalid-date rows, 13 non-positive-quantity rows, 4 negative-price rows and 3 lines with broken product references.
+Use the output section titled **BP1 Q1 — Overall Constructor Reliability** to identify the highest and lowest DNF rates among constructors with at least 100 actual starts.
 
-The resulting sales collection has 2,847 valid invoice lines and 1,151 distinct invoices. It retains 22 sales lines without customer identifiers for product-level analysis; those rows are excluded from customer analysis. Post-cleaning duplicate line IDs, broken customer/product references and invalid dates are all zero. Total cleaned sales value is ₹31,586,676.09.
+Use **BP1 Q2 — Seasonal Constructor Reliability** to compare constructor DNF rates within each season. The output includes a season-specific rank and excludes constructor-seasons with fewer than 20 actual starts.
 
-## BP1 — Which customers should be prioritised for retention outreach?
+Interpretation should consider both the percentage and its denominator. A high rate based on a small eligible sample may be less stable than a similar rate based on many starts. DNF is a recorded outcome and does not by itself establish the underlying cause.
 
-- **Stakeholder:** CRM manager.
-- **Decision:** Identify customers for retention attention using invoice frequency and sales value.
-- **Population:** Customer-identified valid sales lines only (452 distinct purchasing customers).
-- **Metric:** Distinct invoice count per customer, plus line sales value (quantity × unit_price_inr).
+## BP2 — Dependence on the Leading Driver
 
-### Findings
+Use **BP2 Q1 — Leading Driver Points Concentration** to identify constructor-seasons where one participating driver earned a large share of the team's Grand Prix points.
 
-- 322 of 452 purchasing customers have at least two distinct invoices: 71.24%.
-- Highest sales-value customer in this synthetic sample: EC0455, with 8 invoices, 75 units and ₹331,642.71 sales value.
-- The top 10 customers together account for 6.83% of sales value; the top customer alone accounts for 1.05%. This indicates that the simulated revenue is not dominated by one customer.
+Review the leading driver's points alongside total team points, team starts, participating-driver count and the full driver-contribution list. A high share may reflect a strong lead driver, but can also result from a teammate's lower points, missed races, reliability problems or team circumstances. It should not be interpreted as a standalone measure of driver ability.
 
-### Recommendation
+## Recommendations for decision-makers
 
-Use frequency and value together to define testable retention cohorts rather than targeting on spend alone. Because top-10 concentration is modest in this generated sample, do not make the business dependent on a tiny VIP segment. In a real company, test a retention intervention against a control group before claiming it improves repeat purchasing.
+- Treat constructor-season results as a diagnostic shortlist for further engineering review, not proof of a technical defect.
+- Investigate unusually high DNF rates alongside race-level incident, component and reliability records before deciding on corrective action.
+- Review highly concentrated driver-point seasons for resilience and succession planning, while accounting for the car, team strategy and teammate availability.
+- Compare both rates and absolute counts; avoid making decisions from percentages alone.
 
-## BP2 — Which products and categories should receive merchandising attention?
-
-- **Stakeholder:** Merchandising / inventory manager.
-- **Decision:** Prioritise category and SKU review for range planning and replenishment discussions.
-- **Population:** All cleaned positive-quantity invoice lines, including lines with missing customer ID.
-- **Metrics:** Units sold, distinct invoices and sales value in INR.
-
-### Category findings
-
-| Category | Distinct invoices | Units sold | Sales value | Revenue share |
-|---|---:|---:|---:|---:|
-| Kitchen | 422 | 1470 | ₹6,447,930.25 | 20.41% |
-| Fashion | 419 | 1396 | ₹5,738,015.62 | 18.17% |
-| Home | 406 | 1381 | ₹5,389,300.11 | 17.06% |
-| Electronics | 372 | 1305 | ₹5,218,125.37 | 16.52% |
-| Beauty | 417 | 1396 | ₹4,702,596.88 | 14.89% |
-| Fitness | 416 | 1401 | ₹4,090,707.86 | 12.95% |
-
-Kitchen is the largest category by sales value at ₹6,447,930.25 (20.41% of the simulated total).
-
-### Product and time findings
-
-- Highest sales-value SKU: Kitchen Product 36 (P036), 178 units across 58 invoices, with ₹1,219,349.54 sales value.
-- Highest month: July 2025, with 112 distinct invoices, 822 units and ₹3,151,573.23 sales value.
-
-### Recommendation
-
-Prioritise stock-availability review for high-value/high-frequency SKUs and capacity planning for Kitchen and Fashion categories. Examine July demand patterns in subsequent periods before treating the peak as seasonality. Use cost, inventory and margin data before deciding which products are truly most profitable.
-
-## Query design and stage sequence
-
-1. $match defines the valid analysis population and excludes missing customer IDs for BP1.
-2. $group summarises invoice-line rows at customer, SKU, category or month level. $addToSet captures distinct invoices so line counts are not misreported as order counts.
-3. $project derives distinct invoice counts and rounds currency values for readability.
-4. $sort and $limit identify the largest values for action.
-
-## Limitations
-
-- Every row is synthetic and produced by the included generator. Findings do not describe an actual Indian retailer.
-- Sales value is not profit: unit cost, discount cost, fulfilment expense, stockouts and gross margin are not in the dataset.
-- Customer repeat behaviour is generated by a fixed-seed random process; the measured repeat share is a teaching result, not a market benchmark.
-- Monthly observations cover one synthetic calendar year and cannot establish seasonality or causation.
+**Evidence rule:** quote numerical findings only from the current `mongosh_results.txt` generated by the successful workflow run. Do not copy example numbers from another student's report.

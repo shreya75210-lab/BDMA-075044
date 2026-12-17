@@ -1,36 +1,56 @@
-# Assignment 2 — Dataset Validation Report
+# Assignment 2 — Dataset Validation and Query Method
 
-## Source and scope
+## Dataset provenance
 
-The validation script reads all nine source CSVs in assignment2/data/raw. Source: F1DB release v2026.23.0 (CC BY 4.0), processed subset 2015–2026. The files are preserved as copied source data. The script writes the machine-readable output to assignment2/outputs/dataset_profile.json.
+- Primary source: [F1DB Formula 1 Database](https://github.com/f1db/f1db).
+- Release: `v2026.23.0`.
+- Licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
+- Processed scope: seasons 2015–2026 inclusive.
+- Processed subset mirror: [FORE-BDMA-F1-Performance-Analytics](https://github.com/YashAhlawat07/FORE-BDMA-F1-Performance-Analytics/tree/main/data/processed/2015-2026).
+- Database: `F1_analytics_2015-2026`.
 
-## Checks performed
+## Collection profile
 
-1. Collection row counts and total document count.
-2. Unique IDs for circuits, constructors, drivers and races.
-3. Unique composite keys for race results (raceId + driverId), qualifying results (raceId + driverId), and pit stops (raceId + driverId + stop).
-4. Foreign-key integrity from race results, qualifying results and pit stops to races, drivers and constructors.
-5. Foreign-key integrity from races to circuits.
-6. Missing values in selected race-result fields (raceId, year, driverId, constructorId, points and positionNumber).
-7. Result-status counts, actual starts and Grand Prix points total.
+The subset contains 9 collections and 27,848 documents.
 
-## Null and status policy
+| Collection | Documents |
+|---|---:|
+| circuits | 33 |
+| constructors | 23 |
+| drivers | 59 |
+| constructor_standings | 2,599 |
+| driver_standings | 5,364 |
+| pit_stops | 9,117 |
+| qualifying_results | 5,190 |
+| race_results | 5,207 |
+| races | 256 |
+| **Total** | **27,848** |
 
-- Do not turn null race positions into zero. Null is not a finishing position.
-- DNS and DNP are excluded when calculating actual starts, if a start denominator is used.
-- DNF, DSQ and NC remain distinct status values.
-- Null points contribute zero only when summing points.
-- Pit-stop duration analysis excludes records with missing/non-positive timeMillis.
-- Raw CSVs are not overwritten by the preparation script.
+The complete profile, status distribution, missing-value counts, duplicate-key checks and orphan-reference checks are saved in `outputs/dataset_profile.json`.
 
-## Reproducible validation
+## Data-quality treatment used by the analyses
 
-Run:
+- The source CSV files are retained in `data/raw/`; the data is not replaced with generated or synthetic records.
+- Null Grand Prix points are treated as zero only when summing points.
+- Null finishing positions are not converted to zero.
+- DNS and DNP are excluded from actual-start denominators.
+- DNF, DSQ and NC remain separate outcomes.
+- BP2 excludes driver-constructor-season combinations with zero actual starts before calculating the team point share.
+- Constructor and driver names are joined from their master collections; the source IDs remain the grouping keys.
 
-    python assignment2/scripts/prepare_f1_data.py
+## Reproduction
 
-The process prints and writes dataset_profile.json. It exits with a non-zero code if total rows differ from 27,848, if duplicate composite keys are found, or if any checked foreign-key relationship is orphaned. The GitHub Actions workflow also imports the nine collections into MongoDB 7.0 and runs every query script; its actual output transcript is committed in outputs/mongosh_results.txt.
+From the repository root:
 
-## Data provenance note
+```bash
+python assignment2/scripts/prepare_f1_data.py
+python -m pip install pymongo
+python scripts/import_datasets.py
+mongosh "mongodb://localhost:27017/F1_analytics_2015-2026" assignment2/mongosh/assignment2.js
+```
 
-The 2015–2026 processed CSV subset is mirrored in the public FORE-BDMA-F1-Performance-Analytics repository. The underlying F1DB source and licence are credited in the assignment README. The reference assignment's business questions, aggregation pipelines and written analysis are not reused.
+The GitHub Actions workflow performs the same validation and execution against a temporary MongoDB 7.0 service. Its console output is committed to `outputs/mongosh_results.txt`.
+
+## Interpretation cautions
+
+The dataset describes recorded Formula 1 results; the pipelines identify patterns, not causal explanations. Thresholds reduce unstable small groups but do not remove differences in season length, constructor changes, driver substitutions or race conditions. A DNF does not prove a mechanical failure, and leading-driver points share does not measure driver skill in isolation.

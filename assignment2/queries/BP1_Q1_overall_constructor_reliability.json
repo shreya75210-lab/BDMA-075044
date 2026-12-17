@@ -1,0 +1,54 @@
+{
+  "query_id": "BP1_Q1_overall_constructor_reliability",
+  "collection": "race_results",
+  "business_problem": "Constructor Reliability Risk",
+  "description": "Compare constructor DNF rates across the 2015–2026 sample. DNS and DNP are not counted as starts. Only constructors with at least 100 actual starts are included.",
+  "pipeline": [
+    {"$set": {
+      "startedFlag": {"$cond": [{"$in": ["$positionText", ["DNS", "DNP"]]}, 0, 1]},
+      "dnfFlag": {"$cond": [{"$eq": ["$positionText", "DNF"]}, 1, 0]},
+      "dsqFlag": {"$cond": [{"$eq": ["$positionText", "DSQ"]}, 1, 0]},
+      "ncFlag": {"$cond": [{"$eq": ["$positionText", "NC"]}, 1, 0]},
+      "classifiedFlag": {"$cond": [{"$isNumber": "$positionNumber"}, 1, 0]}
+    }},
+    {"$group": {
+      "_id": "$constructorId",
+      "raceEntries": {"$sum": 1},
+      "actualStarts": {"$sum": "$startedFlag"},
+      "dnfs": {"$sum": "$dnfFlag"},
+      "disqualifications": {"$sum": "$dsqFlag"},
+      "notClassified": {"$sum": "$ncFlag"},
+      "classifiedFinishes": {"$sum": "$classifiedFlag"}
+    }},
+    {"$match": {"actualStarts": {"$gte": 100}}},
+    {"$lookup": {
+      "from": "constructors",
+      "let": {"key": "$_id"},
+      "pipeline": [
+        {"$match": {"$expr": {"$eq": ["$id", "$$key"]}}},
+        {"$project": {"_id": 0, "id": 1, "name": 1, "nationality": 1}}
+      ],
+      "as": "constructorInfo"
+    }},
+    {"$unwind": "$constructorInfo"},
+    {"$set": {
+      "dnfRatePct": {"$round": [{"$multiply": [{"$divide": ["$dnfs", "$actualStarts"]}, 100]}, 2]},
+      "classifiedFinishRatePct": {"$round": [{"$multiply": [{"$divide": ["$classifiedFinishes", "$actualStarts"]}, 100]}, 2]}
+    }},
+    {"$project": {
+      "_id": 0,
+      "constructorId": "$_id",
+      "constructorName": "$constructorInfo.name",
+      "nationality": "$constructorInfo.nationality",
+      "raceEntries": 1,
+      "actualStarts": 1,
+      "dnfs": 1,
+      "disqualifications": 1,
+      "notClassified": 1,
+      "classifiedFinishes": 1,
+      "dnfRatePct": 1,
+      "classifiedFinishRatePct": 1
+    }},
+    {"$sort": {"dnfRatePct": -1, "actualStarts": -1, "constructorName": 1}}
+  ]
+}

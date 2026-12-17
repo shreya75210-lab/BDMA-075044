@@ -1,0 +1,64 @@
+{
+  "query_id": "BP1_Q2_seasonal_constructor_reliability",
+  "collection": "race_results",
+  "business_problem": "Constructor Reliability Risk",
+  "description": "Compare DNF rates for each constructor-season with at least 20 actual starts; use a window rank to order constructors within each season.",
+  "pipeline": [
+    {"$match": {
+      "year": {"$gte": 2015, "$lte": 2026},
+      "constructorId": {"$type": "string"},
+      "positionText": {"$type": "string"}
+    }},
+    {"$project": {
+      "year": 1,
+      "constructorId": 1,
+      "positionText": 1,
+      "startedFlag": {"$cond": [{"$in": ["$positionText", ["DNS", "DNP"]]}, 0, 1]},
+      "dnfFlag": {"$cond": [{"$eq": ["$positionText", "DNF"]}, 1, 0]},
+      "dsqFlag": {"$cond": [{"$eq": ["$positionText", "DSQ"]}, 1, 0]},
+      "ncFlag": {"$cond": [{"$eq": ["$positionText", "NC"]}, 1, 0]}
+    }},
+    {"$group": {
+      "_id": {"season": "$year", "constructor": "$constructorId"},
+      "entries": {"$count": {}},
+      "starts": {"$sum": "$startedFlag"},
+      "dnfs": {"$sum": "$dnfFlag"},
+      "dsqs": {"$sum": "$dsqFlag"},
+      "notClassified": {"$sum": "$ncFlag"}
+    }},
+    {"$match": {"starts": {"$gte": 20}}},
+    {"$set": {
+      "dnfRatePct": {"$round": [{"$multiply": [{"$divide": ["$dnfs", "$starts"]}, 100]}, 2]}
+    }},
+    {"$setWindowFields": {
+      "partitionBy": "$_id.season",
+      "sortBy": {"dnfRatePct": -1, "starts": -1, "_id.constructor": 1},
+      "output": {"seasonReliabilityRank": {"$rank": {}}}
+    }},
+    {"$lookup": {
+      "from": "constructors",
+      "let": {"key": "$_id.constructor"},
+      "pipeline": [
+        {"$match": {"$expr": {"$eq": ["$id", "$$key"]}}},
+        {"$project": {"_id": 0, "name": 1, "nationality": 1}}
+      ],
+      "as": "constructorInfo"
+    }},
+    {"$unwind": "$constructorInfo"},
+    {"$project": {
+      "_id": 0,
+      "season": "$_id.season",
+      "constructorId": "$_id.constructor",
+      "constructorName": "$constructorInfo.name",
+      "nationality": "$constructorInfo.nationality",
+      "seasonReliabilityRank": 1,
+      "entries": 1,
+      "starts": 1,
+      "dnfs": 1,
+      "dsqs": 1,
+      "notClassified": 1,
+      "dnfRatePct": 1
+    }},
+    {"$sort": {"season": 1, "seasonReliabilityRank": 1, "constructorName": 1}}
+  ]
+}

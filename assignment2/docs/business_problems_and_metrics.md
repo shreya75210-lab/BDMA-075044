@@ -1,82 +1,55 @@
 # Assignment 2 — Business Problems and Metrics
 
-This assignment uses the same F1DB 2015–2026 dataset as the reference assignment but applies different business questions and aggregation pipelines. The two problems below are original to this submission.
+**Dataset:** F1DB Formula 1 Database, release v2026.23.0; processed seasons 2015–2026; CC BY 4.0.  
+**MongoDB database:** `F1_analytics_2015-2026`  
+**Primary analysis collection:** `race_results`
 
-## BP1 — Qualifying-to-Race Performance
+## BP1 — Constructor Reliability Risk
 
-**Stakeholder:** Sporting director, race-engineering lead or driver-performance analyst.  
-**Decision supported:** Identify driver/constructor pairings and constructor-seasons that tend to convert qualifying pace into strong classified race finishes, and those that commonly gain or lose places after the start.
+**Stakeholder:** Constructor team principal and reliability engineering manager.  
+**Decision supported:** Identify constructors and seasons that merit closer reliability investigation.
 
-### Analytical population
+**Population and grain:** One driver race-result entry; results are grouped first by constructor overall, then by constructor-season.
 
-- Join each qualifying record to the same driver's race result for the same Grand Prix, using raceId + driverId.
-- Both qualifying and race positionNumber must be greater than zero.
-- Only classified race finishes are included in finish-position averages. Non-classified results such as DNF/DNS/DSQ are not interpreted as numeric finish positions.
-- Driver/constructor pairings require at least 10 matched classified finishes in Q1.
-- Constructor-season groups require at least 5 matched classified finishes in Q2.
+**Fields:** `constructorId`, `year`, `positionText`, `positionNumber`. Constructor labels are joined from `constructors` using `constructors.id`.
 
-### Metrics
+**Metric definitions**
 
-| Metric | Definition |
-|---|---|
-| Matched classified finishes | Number of qualifying records successfully matched to a classified Grand Prix finish |
-| Average qualifying position | Mean of qualifying positionNumber |
-| Average finish position | Mean of race positionNumber for the matched classified finishes |
-| Positions gained | Qualifying position minus finishing position; positive means places gained |
-| Average positions gained | Mean of positions gained over matched classified finishes |
-| Podium rate | Podium finishes (position 1–3) divided by matched classified finishes × 100 |
-| Grand Prix points | Sum of race-result points; null values contribute zero to the sum |
+- **Race entries:** all race-result documents for the constructor.
+- **Actual starts:** entries excluding `DNS` (Did Not Start) and `DNP` (Did Not Participate).
+- **DNF count:** entries with `positionText = "DNF"`.
+- **DNF rate (%):** DNF count ÷ actual starts × 100.
+- **Classified finishes:** entries with a numeric `positionNumber`.
+- **Classified-finish rate (%):** classified finishes ÷ actual starts × 100.
+- **DSQ** (disqualified) and **NC** (not classified) are reported separately and are not re-labelled as DNF.
 
-### Pipelines
+**Query thresholds**
 
-- **Q1 — Driver conversion:** groups by driver and constructor across the full period, then joins driver and constructor names. It ranks qualifying-to-race position conversion and podium rate.
-- **Q2 — Constructor-season conversion:** groups by season and constructor to show how conversion varies year to year.
+- Overall comparison: at least 100 actual starts per constructor.
+- Seasonal comparison: at least 20 actual starts per constructor-season.
 
-### Interpretation
+**Why two views?** The overall view highlights persistent differences across the whole period, while the seasonal view reveals short-term changes that can be hidden by an overall average. BP1 Q2 ranks each eligible constructor within its season.
 
-A positive average positions-gained result means the driver typically finished ahead of their qualifying position. A negative result means the average classified finish was behind the qualifying position. Results should be read with the number of matched classified finishes and podium rate; averages alone may conceal variation.
+**Limitations:** DNF is an observed race status, not proof of mechanical failure, design fault or team responsibility. Constructor identities remain as defined in the source; historic rebrands are not combined. The start thresholds reduce small-sample distortion but do not make the groups identical in size or conditions.
 
-### Limitations
+## BP2 — Dependence on the Leading Driver
 
-This is a classified-finisher analysis. It does not measure the full outcome of every qualifying participant because non-classified race results are excluded from finish-position averages. It does not isolate car pace, starting penalties, weather, safety cars, race strategy, teammate roles or track characteristics. It does not prove qualifying performance causes race performance.
+**Stakeholder:** Constructor team principal and sporting director.  
+**Decision supported:** Assess whether a constructor's season points total is concentrated heavily in one driver.
 
----
+**Population and grain:** Driver-constructor-season combinations from Grand Prix race-result entries, 2015–2026.
 
-## BP2 — Pit-Stop Service Efficiency
+**Fields:** `year`, `constructorId`, `driverId`, `points`, `positionText`. Driver and constructor labels are joined from their respective reference collections.
 
-**Stakeholder:** Team operations director, pit-crew performance lead or race-strategy analyst.  
-**Decision supported:** Compare recorded pit-stop service profiles across circuit environments, constructor operations and individual circuits to identify where pit-stop process review may be useful.
+**Metric definitions**
 
-### Analytical population
+- **Driver GP points:** sum of the driver's `points` for that constructor and season; null points are treated as zero for summation.
+- **Driver actual starts:** entries excluding `DNS` and `DNP`.
+- **Participating driver:** a driver with at least one actual start for that constructor in that season.
+- **Team GP points:** sum of GP points from participating drivers only.
+- **Leading-driver share (%):** highest participating driver's GP points ÷ team GP points × 100.
+- **Points gap:** leading participating driver's points minus the lowest participating driver's points.
 
-- Use pit-stop events with numeric timeMillis > 0 and a valid race reference.
-- Join pit_stops.raceId to races.id to obtain circuit type and circuit identity.
-- Constructor comparison joins constructorId to the constructors master collection.
-- Circuit comparison joins races.circuitId to circuits.id.
-- Q1 constructor/circuit-type groups require at least 30 recorded stops.
-- Q2 circuits require at least 50 recorded stops.
+**Query thresholds:** at least 30 team starts and at least two participating drivers in a constructor-season. The pipeline uses `$top` to identify the leading and lowest-scoring drivers. Driver ID ascending is used as a deterministic tie-breaker for equal point totals.
 
-### Metrics
-
-| Metric | Definition |
-|---|---|
-| Pit-stop count | Number of valid recorded stop events |
-| Races with pit stop | Number of distinct race IDs containing an included stop for that group |
-| Stops per race | Pit-stop count divided by distinct races in the group |
-| Drivers | Number of distinct drivers with an included stop |
-| Average stop duration | Mean timeMillis divided by 1,000, reported in seconds |
-| Longest stop | Maximum timeMillis divided by 1,000, reported in seconds |
-| Stops over 30 seconds | Count of records where timeMillis > 30,000 |
-
-### Pipelines
-
-- **Q1 — Circuit type and constructor:** compares each constructor's stop count, stops per race, average/longest duration and over-30-second count by race circuit type.
-- **Q2 — Circuit-level profile:** compares these operational metrics by circuit name and circuit type.
-
-### Interpretation
-
-Higher stops per race may reflect different race, tyre or circuit conditions and should not automatically be interpreted as inefficient strategy. Longer recorded stop times may be candidates for operational review, but the dataset does not contain enough context to attribute their cause to crew performance.
-
-### Limitations
-
-Stop duration is affected by safety cars, damage repairs, penalties, tyre strategy, pit-lane layout, race conditions and event-specific circumstances. The pipeline is descriptive and does not control for these factors. A recorded service duration over 30 seconds is a screening threshold, not a universal definition of a failed stop. These metrics do not prove causation or rank the intrinsic skill of crews.
+**Limitations:** A high share indicates concentration, not superior individual skill or causation. A driver's contribution is affected by car performance, reliability, team strategy, injuries, substitutions and race circumstances. Only Grand Prix points are counted; sprint points are excluded. A share is undefined (null) when team GP points are zero.

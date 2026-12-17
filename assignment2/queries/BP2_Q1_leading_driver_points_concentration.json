@@ -1,0 +1,92 @@
+{
+  "query_id": "BP2_Q1_leading_driver_points_concentration",
+  "collection": "race_results",
+  "business_problem": "Dependence on the Leading Driver",
+  "description": "Measure each constructor-season's share of Grand Prix points earned by its leading participating driver. Participating drivers must have at least one actual start; groups need at least 30 team starts and two participating drivers.",
+  "pipeline": [
+    {"$project": {
+      "year": 1,
+      "constructorId": 1,
+      "driverId": 1,
+      "pointsForSeason": {"$ifNull": ["$points", 0]},
+      "startedFlag": {"$cond": [{"$in": ["$positionText", ["DNS", "DNP"]]}, 0, 1]}
+    }},
+    {"$group": {
+      "_id": {"season": "$year", "constructor": "$constructorId", "driver": "$driverId"},
+      "driverPoints": {"$sum": "$pointsForSeason"},
+      "driverStarts": {"$sum": "$startedFlag"}
+    }},
+    {"$match": {"driverStarts": {"$gt": 0}}},
+    {"$project": {
+      "season": "$_id.season",
+      "constructorId": "$_id.constructor",
+      "driverId": "$_id.driver",
+      "driverPoints": 1,
+      "driverStarts": 1
+    }},
+    {"$group": {
+      "_id": {"season": "$season", "constructor": "$constructorId"},
+      "teamPoints": {"$sum": "$driverPoints"},
+      "teamStarts": {"$sum": "$driverStarts"},
+      "participatingDrivers": {"$sum": 1},
+      "leadingDriver": {"$top": {
+        "sortBy": {"driverPoints": -1, "driverId": 1},
+        "output": {"driverId": "$driverId", "points": "$driverPoints", "starts": "$driverStarts"}
+      }},
+      "lowestScoringDriver": {"$top": {
+        "sortBy": {"driverPoints": 1, "driverId": 1},
+        "output": {"driverId": "$driverId", "points": "$driverPoints", "starts": "$driverStarts"}
+      }},
+      "driverContributions": {"$push": {
+        "driverId": "$driverId",
+        "points": "$driverPoints",
+        "starts": "$driverStarts"
+      }}
+    }},
+    {"$match": {"teamStarts": {"$gte": 30}, "participatingDrivers": {"$gte": 2}}},
+    {"$lookup": {
+      "from": "constructors",
+      "localField": "_id.constructor",
+      "foreignField": "id",
+      "as": "constructorInfo"
+    }},
+    {"$unwind": "$constructorInfo"},
+    {"$lookup": {
+      "from": "drivers",
+      "localField": "leadingDriver.driverId",
+      "foreignField": "id",
+      "as": "leadingDriverInfo"
+    }},
+    {"$unwind": "$leadingDriverInfo"},
+    {"$set": {
+      "leadingDriverSharePct": {"$cond": [
+        {"$gt": ["$teamPoints", 0]},
+        {"$round": [{"$multiply": [{"$divide": ["$leadingDriver.points", "$teamPoints"]}, 100]}, 2]},
+        null
+      ]},
+      "pointsGap": {"$subtract": ["$leadingDriver.points", "$lowestScoringDriver.points"]},
+      "driverContributions": {"$sortArray": {
+        "input": "$driverContributions",
+        "sortBy": {"points": -1, "driverId": 1}
+      }}
+    }},
+    {"$project": {
+      "_id": 0,
+      "season": "$_id.season",
+      "constructorId": "$_id.constructor",
+      "constructorName": "$constructorInfo.name",
+      "teamPoints": {"$round": ["$teamPoints", 1]},
+      "teamStarts": 1,
+      "participatingDrivers": 1,
+      "leadingDriverId": "$leadingDriver.driverId",
+      "leadingDriverName": "$leadingDriverInfo.name",
+      "leadingDriverPoints": {"$round": ["$leadingDriver.points", 1]},
+      "lowestScoringDriverId": "$lowestScoringDriver.driverId",
+      "lowestScoringDriverPoints": {"$round": ["$lowestScoringDriver.points", 1]},
+      "leadingDriverSharePct": 1,
+      "pointsGap": {"$round": ["$pointsGap", 1]},
+      "driverContributions": 1
+    }},
+    {"$sort": {"season": 1, "leadingDriverSharePct": -1, "constructorName": 1}}
+  ]
+}
