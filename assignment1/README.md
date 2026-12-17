@@ -5,74 +5,46 @@
 
 ## Domain and dataset
 
-This assignment models a small **campus bookstore**. The dataset is synthetic and is generated reproducibly by `src/generate_data.py` using seed `75044`. One document in `orders` represents one customer order; order lines are embedded because they are normally read with the parent order. Customer and product entities are separate collections and are referenced by identifiers to avoid repeating descriptive master data on every order.
+The domain is a campus bookstore. The reproducible dataset is synthetic, created with seed 75044. It contains 60 customers, 15 products and 300 initial orders. One document in the orders collection represents one order. The generator produces raw source copies and cleaned import collections. No real student/customer observations or personal data are used.
 
-Synthetic records are not real customer or transaction observations. The generator and its rules are included in this repository.
+## Entity relationships and document design
 
-## Data model
+- customers: one document per customer, keyed by customer_id.
+- products: one document per product, keyed by product_id.
+- orders: one document per order, keyed by order_id; references one customer and embeds line items containing product references, quantity and historical unit price.
 
-- `customers`: one document per customer, keyed by `customer_id`.
-- `products`: one document per product, keyed by `product_id`.
-- `orders`: one document per order, keyed by `order_id`; contains a customer reference and embedded line items with product references, quantity and historical unit price.
-
-This hybrid model keeps customer/product master data in one place while embedding bounded line items that are commonly retrieved with the order.
-
-## Deliverables
-
-| Deliverable | Location |
-|---|---|
-| Reproducible generator | `src/generate_data.py` |
-| MongoDB validation and query script | `mongosh/assignment1.js` |
-| Field dictionary and modelling rationale | `docs/data_dictionary.md` |
-| Validation evidence | `docs/validation_log.md` |
-| Generated sample data | `data/*.json` (created by the generator) |
-| Generator validation summary | `outputs/generator_validation.json` |
-
-## Setup
-
-Requires Python 3.10+ and MongoDB Community Server or MongoDB Atlas.
-
-```bash
-python -m venv .venv
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-# macOS/Linux: source .venv/bin/activate
-pip install -r assignment1/requirements.txt
-python assignment1/src/generate_data.py
-```
-
-Import the generated files from the repository root:
-
-```bash
-mongoimport --db bdma_a1 --collection customers --file assignment1/data/customers.json --jsonArray
-mongoimport --db bdma_a1 --collection products --file assignment1/data/products.json --jsonArray
-mongoimport --db bdma_a1 --collection orders --file assignment1/data/orders.json --jsonArray
-```
-
-Run MongoDB checks and queries:
-
-```bash
-mongosh "mongodb://localhost:27017/bdma_a1" assignment1/mongosh/assignment1.js
-```
-
-For Atlas, use your own connection string locally. Never place it in this repository.
+Customer and product master records are referenced to avoid unnecessary duplication and allow independent updates. Order lines are embedded because their number per order is bounded and they are normally read with the parent order. Historical transaction prices are embedded so later catalogue price updates do not change old orders.
 
 ## Cleaning and validation
 
-The generator produces controlled data with documented fields and allowed values. The MongoDB script checks duplicate identifiers, required fields, numeric ranges, allowed categories/statuses, broken references and order-total reconciliation. The Python-generated validation summary checks the files before import. Record the actual terminal output and any corrective action in `docs/validation_log.md`. Do not claim that defects were found or fixed unless executed checks demonstrate that.
+The generator includes controlled, disclosed data-quality cases: duplicate customer/product/order IDs, category spelling/case variants, one missing customer segment, an invalid product price, an unparseable order date, a broken customer reference, a zero-quantity line and a channel case variant. The reproducible cleaning process removes duplicates, normalises documented labels, fills the missing segment as Unknown, restores the product price from the generator's canonical catalogue record, excludes the date/reference-invalid orders and removes the invalid line. Every count is recorded in outputs/generator_validation.json; MongoDB-side validation is separately run by the repository CI workflow.
+
+## Setup and import
+
+Requires Python 3.10+ and MongoDB 7.0+ (mongoimport, mongosh). From repository root:
+
+    python assignment1/src/generate_data.py
+    python assignment1/src/analyse_data.py
+    mongoimport --db bdma_a1 --collection customers --file assignment1/data/customers.json --jsonArray
+    mongoimport --db bdma_a1 --collection products --file assignment1/data/products.json --jsonArray
+    mongoimport --db bdma_a1 --collection orders --file assignment1/data/orders.json --jsonArray
+    mongosh "mongodb://localhost:27017/bdma_a1" assignment1/mongosh/assignment1.js
+
+Use your own Atlas connection string locally if required; never commit credentials.
 
 ## Query coverage
 
-The script demonstrates unique indexes, filters, projections, sorting, counts, grouped summaries, relationship-aware lookups and aggregation. Each query has a comment describing its business meaning.
+The MongoDB script creates unique and compound indexes; counts documents; checks duplicate keys, required fields, numeric domains and broken references; reconciles embedded order totals; and demonstrates filters, projections, sorting, counts, grouping, lookup, unwind and multi-stage aggregation. It explains the purpose of each query in comments.
 
-## Before submission
+## Outputs and interpretation
 
-1. Regenerate data and confirm that the printed row counts match the JSON files.
-2. Import all three collections into your MongoDB database.
-3. Execute the MongoDB script and inspect every output.
-4. Save screenshots from your own mongosh/Compass session under `assignment1/outputs/screenshots/`.
-5. Replace the run-specific placeholders in `docs/validation_log.md` with actual MongoDB results.
-6. Be ready to explain embedding vs referencing, keys, missing values, validation and each query.
+- outputs/generator_validation.json: actual pre-import validation counts.
+- outputs/analysis_results.json: reproducible independent reference summaries for interpreting query results.
+- docs/query_findings.md: results, business interpretation and limitations.
+- outputs/mongosh_results.txt: actual MongoDB output produced by the GitHub Actions MongoDB 7.0 integration run.
+
+The cleaned dataset has 297 orders and 740 order lines. There are 240 completed orders with a combined completed-order value of ₹893,984.08. The top product by completed-order sales is Economics Study Book 07 (BK007), with 106 units and ₹131,118.82. These are synthetic illustrative results, not observations from an actual bookstore.
 
 ## AI disclosure
 
-An AI assistant was used to help draft the initial structure, generator, documentation and query examples. The student must run, inspect, adapt and understand the final work and verify all reported results before submission.
+An AI assistant helped draft the generator, cleaning logic, MongoDB queries and report structure. The student is responsible for reviewing the work, verifying all outputs and being able to explain every modelling choice and query.
