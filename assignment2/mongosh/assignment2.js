@@ -1,70 +1,173 @@
-// Assignment 2 — Synthetic Indian e-commerce sales lines.
-// Run after importing sales_lines.jsonl, customers.json and products.json.
-const lines=db.getCollection("sales_lines");
-lines.createIndex({line_id:1},{unique:true});
-lines.createIndex({customer_id:1,invoice_date:1});
-lines.createIndex({product_id:1,invoice_month:1});
+// Assignment 2 — F1DB 2015–2026
+// Database: F1_analytics_2015-2026
+// Run: mongosh "mongodb://localhost:27017/F1_analytics_2015-2026" assignment2/mongosh/assignment2.js
+// Compass-ready JSON pipelines are stored in assignment2/queries/.
+const f1 = db.getSiblingDB("F1_analytics_2015-2026");
+const qualifying = f1.getCollection("qualifying_results");
+const pitStops = f1.getCollection("pit_stops");
 
-print("\n=== CLEANED SALES COLLECTION RECONCILIATION ===");
+print("\n=== ASSIGNMENT 2 — F1DB 2015–2026 ===");
+print("\n=== NINE-COLLECTION DATABASE COUNTS ===");
 printjson({
-  sales_line_rows:lines.countDocuments({}),
-  customer_id_present:lines.countDocuments({customer_id:{$exists:true}}),
-  customer_id_missing:lines.countDocuments({customer_id:{$exists:false}}),
-  sales_value_inr:lines.aggregate([
-    {$group:{_id:null,total:{$sum:"$line_revenue_inr"}}},
-    {$project:{_id:0,total:{$round:["$total",2]}}}
-  ]).toArray()
+  circuits: f1.circuits.countDocuments({}),
+  constructors: f1.constructors.countDocuments({}),
+  drivers: f1.drivers.countDocuments({}),
+  constructor_standings: f1.constructor_standings.countDocuments({}),
+  driver_standings: f1.driver_standings.countDocuments({}),
+  pit_stops: f1.pit_stops.countDocuments({}),
+  qualifying_results: f1.qualifying_results.countDocuments({}),
+  race_results: f1.race_results.countDocuments({}),
+  races: f1.races.countDocuments({})
 });
 
-// BP1 — CRM manager: frequency and sales contribution enriched from customer dimension.
-// $addToSet counts distinct invoices, not individual invoice-line rows.
-print("\n=== BP1: TOP CUSTOMERS BY SALES VALUE ===");
-printjson(lines.aggregate([
-  {$match:{customer_id:{$exists:true},line_revenue_inr:{$gte:0}}},
-  {$group:{_id:"$customer_id",invoices:{$addToSet:"$invoice_no"},revenue:{$sum:"$line_revenue_inr"},units:{$sum:"$quantity"}}},
-  {$lookup:{from:"customers",localField:"_id",foreignField:"customer_id",as:"customer"}},
-  {$unwind:"$customer"},
-  {$project:{_id:0,customer_id:"$_id",segment:"$customer.segment",region:"$customer.region",
-    distinct_invoices:{$size:"$invoices"},revenue_inr:{$round:["$revenue",2]},units:1}},
-  {$sort:{revenue_inr:-1,distinct_invoices:-1}},
-  {$limit:10}
-]).toArray());
+function runPipeline(title, collection, pipeline) {
+  print("\n=== " + title + " ===");
+  const result = collection.aggregate(pipeline, { allowDiskUse: true }).toArray();
+  printjson(result);
+  print("Returned documents: " + result.length);
+}
 
-print("\n=== BP1: ONE-TIME VS REPEAT CUSTOMERS ===");
-printjson(lines.aggregate([
-  {$match:{customer_id:{$exists:true}}},
-  {$group:{_id:"$customer_id",invoices:{$addToSet:"$invoice_no"},revenue:{$sum:"$line_revenue_inr"}}},
-  {$project:{invoice_count:{$size:"$invoices"},revenue:1}},
-  {$group:{_id:{$cond:[{$gte:["$invoice_count",2]},"Repeat (2+ invoices)","One-time (1 invoice)"]},customers:{$sum:1},revenue:{$sum:"$revenue"}}},
-  {$project:{_id:0,segment:"$_id",customers:1,revenue_inr:{$round:["$revenue",2]}}},
-  {$sort:{revenue_inr:-1}}
-]).toArray());
+// BP1 — Does qualifying position translate into a better classified race finish?
+// Positive positionsGained means the driver improved relative to qualifying.
+const bp1q1 = [
+  { $match: { positionNumber: { $gt: 0 }, driverId: { $type: "string" }, raceId: { $type: "number" } } },
+  { $lookup: {
+      from: "race_results",
+      let: { raceKey: "$raceId", driverKey: "$driverId" },
+      pipeline: [
+        { $match: { $expr: { $and: [
+          { $eq: ["$raceId", "$$raceKey"] }, { $eq: ["$driverId", "$$driverKey"] }, { $gt: ["$positionNumber", 0] }
+        ] } } },
+        { $project: { _id: 0, raceId: 1, driverId: 1, constructorId: 1, positionNumber: 1, points: 1 } }
+      ],
+      as: "race"
+  } },
+  { $unwind: "$race" },
+  { $project: {
+      driverId: "$driverId", constructorId: "$race.constructorId",
+      qualifyingPosition: "$positionNumber", finishPosition: "$race.positionNumber",
+      positionsGained: { $subtract: ["$positionNumber", "$race.positionNumber"] },
+      gpPoints: { $ifNull: ["$race.points", 0] }, isPodium: { $lte: ["$race.positionNumber", 3] }
+  } },
+  { $group: {
+      _id: { driverId: "$driverId", constructorId: "$constructorId" },
+      classifiedFinishes: { $sum: 1 }, avgQualifyingPosition: { $avg: "$qualifyingPosition" },
+      avgFinishPosition: { $avg: "$finishPosition" }, avgPositionsGained: { $avg: "$positionsGained" },
+      podiumFinishes: { $sum: { $cond: ["$isPodium", 1, 0] } }, gpPoints: { $sum: "$gpPoints" }
+  } },
+  { $match: { classifiedFinishes: { $gte: 10 } } },
+  { $lookup: { from: "drivers", localField: "_id.driverId", foreignField: "id", as: "driver" } },
+  { $lookup: { from: "constructors", localField: "_id.constructorId", foreignField: "id", as: "constructor" } },
+  { $unwind: "$driver" }, { $unwind: "$constructor" },
+  { $project: {
+      _id: 0, driverId: "$_id.driverId", driverName: "$driver.name",
+      constructorId: "$_id.constructorId", constructorName: "$constructor.name",
+      classifiedFinishes: 1,
+      avgQualifyingPosition: { $round: ["$avgQualifyingPosition", 2] },
+      avgFinishPosition: { $round: ["$avgFinishPosition", 2] },
+      avgPositionsGained: { $round: ["$avgPositionsGained", 2] },
+      podiumFinishes: 1,
+      podiumRatePct: { $round: [{ $multiply: [{ $divide: ["$podiumFinishes", "$classifiedFinishes"] }, 100] }, 2] },
+      gpPoints: { $round: ["$gpPoints", 1] }
+  } },
+  { $sort: { avgPositionsGained: -1, classifiedFinishes: -1 } }
+];
+runPipeline("BP1 Q1 — Driver Qualifying-to-Race Conversion", qualifying, bp1q1);
 
-// BP2 — Merchandising manager: product/category/month contribution.
-// Lookup product descriptions from the catalogue dimension rather than relying on denormalised line labels.
-print("\n=== BP2: TOP PRODUCTS ===");
-printjson(lines.aggregate([
-  {$group:{_id:"$product_id",invoices:{$addToSet:"$invoice_no"},units:{$sum:"$quantity"},revenue:{$sum:"$line_revenue_inr"}}},
-  {$lookup:{from:"products",localField:"_id",foreignField:"product_id",as:"product"}},
-  {$unwind:"$product"},
-  {$project:{_id:0,product_id:"$_id",product_name:"$product.product_name",category:"$product.category",
-    distinct_invoices:{$size:"$invoices"},units_sold:"$units",revenue_inr:{$round:["$revenue",2]}}},
-  {$sort:{revenue_inr:-1}},
-  {$limit:15}
-]).toArray());
+// BP1 Q2 — Same question grouped by constructor and season (minimum five classified finishes).
+const bp1q2 = [
+  { $match: { positionNumber: { $gt: 0 }, driverId: { $type: "string" }, raceId: { $type: "number" } } },
+  { $lookup: {
+      from: "race_results",
+      let: { raceKey: "$raceId", driverKey: "$driverId" },
+      pipeline: [
+        { $match: { $expr: { $and: [
+          { $eq: ["$raceId", "$$raceKey"] }, { $eq: ["$driverId", "$$driverKey"] }, { $gt: ["$positionNumber", 0] }
+        ] } } },
+        { $project: { _id: 0, raceId: 1, year: 1, constructorId: 1, positionNumber: 1 } }
+      ],
+      as: "race"
+  } },
+  { $unwind: "$race" },
+  { $project: {
+      year: "$year", constructorId: "$race.constructorId",
+      qualifyingPosition: "$positionNumber", finishPosition: "$race.positionNumber",
+      positionsGained: { $subtract: ["$positionNumber", "$race.positionNumber"] },
+      isPodium: { $lte: ["$race.positionNumber", 3] }
+  } },
+  { $group: {
+      _id: { year: "$year", constructorId: "$constructorId" },
+      classifiedFinishes: { $sum: 1 }, avgQualifyingPosition: { $avg: "$qualifyingPosition" },
+      avgFinishPosition: { $avg: "$finishPosition" }, avgPositionsGained: { $avg: "$positionsGained" },
+      podiums: { $sum: { $cond: ["$isPodium", 1, 0] } }
+  } },
+  { $match: { classifiedFinishes: { $gte: 5 } } },
+  { $lookup: { from: "constructors", localField: "_id.constructorId", foreignField: "id", as: "constructor" } },
+  { $unwind: "$constructor" },
+  { $project: {
+      _id: 0, year: "$_id.year", constructorId: "$_id.constructorId", constructorName: "$constructor.name",
+      classifiedFinishes: 1,
+      avgQualifyingPosition: { $round: ["$avgQualifyingPosition", 2] },
+      avgFinishPosition: { $round: ["$avgFinishPosition", 2] },
+      avgPositionsGained: { $round: ["$avgPositionsGained", 2] },
+      podiums: 1,
+      podiumConversionPct: { $round: [{ $multiply: [{ $divide: ["$podiums", "$classifiedFinishes"] }, 100] }, 2] }
+  } },
+  { $sort: { year: 1, avgPositionsGained: -1 } }
+];
+runPipeline("BP1 Q2 — Constructor-Season Qualifying Conversion", qualifying, bp1q2);
 
-print("\n=== BP2: CATEGORY PERFORMANCE ===");
-printjson(lines.aggregate([
-  {$group:{_id:"$category",invoices:{$addToSet:"$invoice_no"},units:{$sum:"$quantity"},revenue:{$sum:"$line_revenue_inr"}}},
-  {$project:{_id:0,category:"$_id",distinct_invoices:{$size:"$invoices"},units_sold:"$units",revenue_inr:{$round:["$revenue",2]}}},
-  {$sort:{revenue_inr:-1}}
-]).toArray());
+// BP2 — How do pit-stop service patterns vary by circuit type and location?
+const bp2q1 = [
+  { $match: { timeMillis: { $gt: 0 }, raceId: { $type: "number" }, constructorId: { $type: "string" } } },
+  { $lookup: { from: "races", localField: "raceId", foreignField: "id", as: "race" } },
+  { $unwind: "$race" },
+  { $group: {
+      _id: { circuitType: { $ifNull: ["$race.circuitType", "Unknown"] }, constructorId: "$constructorId" },
+      pitStopCount: { $sum: 1 }, raceIds: { $addToSet: "$raceId" }, driverIds: { $addToSet: "$driverId" },
+      avgDurationMillis: { $avg: "$timeMillis" }, maxDurationMillis: { $max: "$timeMillis" },
+      over30Seconds: { $sum: { $cond: [{ $gt: ["$timeMillis", 30000] }, 1, 0] } }
+  } },
+  { $match: { pitStopCount: { $gte: 30 } } },
+  { $lookup: { from: "constructors", localField: "_id.constructorId", foreignField: "id", as: "constructor" } },
+  { $unwind: "$constructor" },
+  { $project: {
+      _id: 0, circuitType: "$_id.circuitType", constructorId: "$_id.constructorId",
+      constructorName: "$constructor.name", pitStopCount: 1,
+      racesWithPitStop: { $size: "$raceIds" }, drivers: { $size: "$driverIds" },
+      stopsPerRace: { $round: [{ $divide: ["$pitStopCount", { $size: "$raceIds" }] }, 2] },
+      averageStopSeconds: { $round: [{ $divide: ["$avgDurationMillis", 1000] }, 3] },
+      longestStopSeconds: { $round: [{ $divide: ["$maxDurationMillis", 1000] }, 3] },
+      stopsOver30Seconds: "$over30Seconds"
+  } },
+  { $sort: { circuitType: 1, averageStopSeconds: 1, pitStopCount: -1 } }
+];
+runPipeline("BP2 Q1 — Pit-Stop Service by Circuit Type and Constructor", pitStops, bp2q1);
 
-print("\n=== BP2: MONTHLY PERFORMANCE ===");
-printjson(lines.aggregate([
-  {$group:{_id:"$invoice_month",invoices:{$addToSet:"$invoice_no"},units:{$sum:"$quantity"},revenue:{$sum:"$line_revenue_inr"}}},
-  {$project:{_id:0,month:"$_id",distinct_invoices:{$size:"$invoices"},units_sold:"$units",revenue_inr:{$round:["$revenue",2]}}},
-  {$sort:{month:1}}
-]).toArray());
+// BP2 Q2 — Circuit-level pit-stop operating profile (minimum 50 recorded stops).
+const bp2q2 = [
+  { $match: { timeMillis: { $gt: 0 }, raceId: { $type: "number" } } },
+  { $lookup: { from: "races", localField: "raceId", foreignField: "id", as: "race" } },
+  { $unwind: "$race" },
+  { $lookup: { from: "circuits", localField: "race.circuitId", foreignField: "id", as: "circuit" } },
+  { $unwind: "$circuit" },
+  { $group: {
+      _id: { circuitId: "$race.circuitId", circuitName: "$circuit.name", circuitType: "$race.circuitType" },
+      pitStopCount: { $sum: 1 }, raceIds: { $addToSet: "$raceId" }, driverIds: { $addToSet: "$driverId" },
+      avgDurationMillis: { $avg: "$timeMillis" }, maxDurationMillis: { $max: "$timeMillis" },
+      over30Seconds: { $sum: { $cond: [{ $gt: ["$timeMillis", 30000] }, 1, 0] } }
+  } },
+  { $match: { pitStopCount: { $gte: 50 } } },
+  { $project: {
+      _id: 0, circuitId: "$_id.circuitId", circuitName: "$_id.circuitName", circuitType: "$_id.circuitType",
+      pitStopCount: 1, racesInSample: { $size: "$raceIds" }, driversInSample: { $size: "$driverIds" },
+      stopsPerRace: { $round: [{ $divide: ["$pitStopCount", { $size: "$raceIds" }] }, 2] },
+      averageStopSeconds: { $round: [{ $divide: ["$avgDurationMillis", 1000] }, 3] },
+      longestStopSeconds: { $round: [{ $divide: ["$maxDurationMillis", 1000] }, 3] },
+      stopsOver30Seconds: "$over30Seconds"
+  } },
+  { $sort: { averageStopSeconds: 1, pitStopCount: -1 } }
+];
+runPipeline("BP2 Q2 — Pit-Stop Service by Circuit", pitStops, bp2q2);
 
 print("\n=== END ASSIGNMENT 2 ===");
