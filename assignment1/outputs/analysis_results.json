@@ -1,0 +1,25 @@
+{
+  "dataset": "Synthetic campus bookstore",
+  "clean_counts": {"customers":60,"products":15,"orders":297,"order_lines":740},
+  "status_breakdown": {"Completed":240,"Pending":16,"Cancelled":23,"Returned":18},
+  "channel_breakdown": {"Campus Counter":95,"Mobile App":88,"Website":114},
+  "completed_order_count": 240,
+  "completed_order_value_inr": 893984.08,
+  "top_10_products_by_completed_sales": [
+    {"product_id":"BK007","title":"Economics Study Book 07","category":"Economics","units":106,"sales_inr":131118.82},
+    {"product_id":"BK010","title":"Design Study Book 10","category":"Design","units":105,"sales_inr":101947.65},
+    {"product_id":"BK001","title":"Management Study Book 01","category":"Management","units":81,"sales_inr":87966.81},
+    {"product_id":"BK014","title":"Literature Study Book 14","category":"Literature","units":84,"sales_inr":78625.68},
+    {"product_id":"BK013","title":"Technology Study Book 13","category":"Technology","units":62,"sales_inr":77052.98},
+    {"product_id":"BK003","title":"Technology Study Book 03","category":"Technology","units":62,"sales_inr":70131.92},
+    {"product_id":"BK006","title":"Management Study Book 06","category":"Management","units":84,"sales_inr":59711.40},
+    {"product_id":"BK009","title":"Literature Study Book 09","category":"Literature","units":86,"sales_inr":59357.20},
+    {"product_id":"BK002","title":"Economics Study Book 02","category":"Economics","units":89,"sales_inr":57767.23},
+    {"product_id":"BK011","title":"Management Study Book 11","category":"Management","units":60,"sales_inr":56800.20}
+  ],
+  "interpretation_guardrails": [
+    "The data is synthetic and illustrative, not observed campus commerce.",
+    "Only Completed orders are included in sales value.",
+    "Sales value is not profit because product cost is not modelled."
+  ]
+}
