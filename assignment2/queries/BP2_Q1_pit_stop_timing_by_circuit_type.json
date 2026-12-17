@@ -1,0 +1,249 @@
+{
+  "query_id": "BP2_Q1_pit_stop_timing_by_circuit_type",
+  "collection": "pit_stops",
+  "business_problem": "Pit-Stop Timing Strategy",
+  "pipeline": [
+    {
+      "$match": {
+        "lap": {
+          "$gt": 0
+        },
+        "raceId": {
+          "$type": "number"
+        },
+        "constructorId": {
+          "$type": "string"
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "races",
+        "localField": "raceId",
+        "foreignField": "id",
+        "as": "race"
+      }
+    },
+    {
+      "$unwind": "$race"
+    },
+    {
+      "$match": {
+        "race.laps": {
+          "$gt": 0
+        }
+      }
+    },
+    {
+      "$addFields": {
+        "raceProgressPct": {
+          "$multiply": [
+            {
+              "$divide": [
+                "$lap",
+                "$race.laps"
+              ]
+            },
+            100
+          ]
+        }
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "circuitType": {
+            "$ifNull": [
+              "$race.circuitType",
+              "Unknown"
+            ]
+          },
+          "constructorId": "$constructorId"
+        },
+        "pitStopCount": {
+          "$sum": 1
+        },
+        "raceIds": {
+          "$addToSet": "$raceId"
+        },
+        "driverIds": {
+          "$addToSet": "$driverId"
+        },
+        "avgStopLap": {
+          "$avg": "$lap"
+        },
+        "avgRaceProgressPct": {
+          "$avg": "$raceProgressPct"
+        },
+        "earlyStops": {
+          "$sum": {
+            "$cond": [
+              {
+                "$lte": [
+                  "$raceProgressPct",
+                  33.3333
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        },
+        "middleStops": {
+          "$sum": {
+            "$cond": [
+              {
+                "$and": [
+                  {
+                    "$gt": [
+                      "$raceProgressPct",
+                      33.3333
+                    ]
+                  },
+                  {
+                    "$lte": [
+                      "$raceProgressPct",
+                      66.6667
+                    ]
+                  }
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        },
+        "lateStops": {
+          "$sum": {
+            "$cond": [
+              {
+                "$gt": [
+                  "$raceProgressPct",
+                  66.6667
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$match": {
+        "pitStopCount": {
+          "$gte": 30
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "constructors",
+        "localField": "_id.constructorId",
+        "foreignField": "id",
+        "as": "constructor"
+      }
+    },
+    {
+      "$unwind": "$constructor"
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "circuitType": "$_id.circuitType",
+        "constructorId": "$_id.constructorId",
+        "constructorName": "$constructor.name",
+        "pitStopCount": 1,
+        "racesWithStops": {
+          "$size": "$raceIds"
+        },
+        "drivers": {
+          "$size": "$driverIds"
+        },
+        "stopsPerRace": {
+          "$round": [
+            {
+              "$divide": [
+                "$pitStopCount",
+                {
+                  "$size": "$raceIds"
+                }
+              ]
+            },
+            2
+          ]
+        },
+        "avgStopLap": {
+          "$round": [
+            "$avgStopLap",
+            2
+          ]
+        },
+        "avgRaceProgressPct": {
+          "$round": [
+            "$avgRaceProgressPct",
+            2
+          ]
+        },
+        "earlyStops": 1,
+        "middleStops": 1,
+        "lateStops": 1,
+        "earlySharePct": {
+          "$round": [
+            {
+              "$multiply": [
+                {
+                  "$divide": [
+                    "$earlyStops",
+                    "$pitStopCount"
+                  ]
+                },
+                100
+              ]
+            },
+            2
+          ]
+        },
+        "middleSharePct": {
+          "$round": [
+            {
+              "$multiply": [
+                {
+                  "$divide": [
+                    "$middleStops",
+                    "$pitStopCount"
+                  ]
+                },
+                100
+              ]
+            },
+            2
+          ]
+        },
+        "lateSharePct": {
+          "$round": [
+            {
+              "$multiply": [
+                {
+                  "$divide": [
+                    "$lateStops",
+                    "$pitStopCount"
+                  ]
+                },
+                100
+              ]
+            },
+            2
+          ]
+        }
+      }
+    },
+    {
+      "$sort": {
+        "circuitType": 1,
+        "avgRaceProgressPct": 1,
+        "pitStopCount": -1
+      }
+    }
+  ]
+}
