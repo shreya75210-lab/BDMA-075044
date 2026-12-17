@@ -1,7 +1,7 @@
 # Assignment 2 Data
 
-Download the **Online Retail** workbook from the UCI Machine Learning Repository: https://archive.ics.uci.edu/dataset/352/online+retail
+This is a second, independent, reproducible synthetic Indian e-commerce dataset (not the campus-bookstore dataset used in Assignment 1). From repository root run python assignment2/src/generate_data.py.
 
-Save it locally as `Online Retail.xlsx` in this folder. The UCI listing reports 541,909 instances and CC BY 4.0. Citation: Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33.
+The script writes customer and product dimensions, raw source invoice lines and a cleaned JSON Lines/CSV sales collection. Seed 75210. Synthetic quality issues are deliberately injected and counted: exact duplicates, cancellations, return/zero-quantity lines, invalid dates/prices and a small number of broken product references. The cleaning rules and before/after evidence are recorded in outputs/quality_report.json. Missing customer identifiers are retained for product-level analysis but excluded from customer-level analysis.
 
-The original workbook is not committed to Git. Run `python assignment2/src/prepare_data.py` from the repository root; it will create `retail_lines.jsonl`, `retail_lines_clean.csv` and `outputs/quality_report.json`.
+No real business or personal data is included. All values are clearly labelled synthetic.
