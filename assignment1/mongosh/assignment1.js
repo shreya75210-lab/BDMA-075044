@@ -80,6 +80,12 @@ printjson(orders.aggregate([
 
 print("\n=== BASIC QUERIES ===");
 print("Q1 completed orders:", orders.countDocuments({ status: "Completed" }));
+print("Q1b orders by status:");
+printjson(orders.aggregate([
+  { $group: { _id: "$status", orders: { $sum: 1 } } },
+  { $sort: { orders: -1 } }
+]).toArray());
+
 print("Q2 recent completed orders:");
 printjson(orders.find(
   { status: "Completed" },
