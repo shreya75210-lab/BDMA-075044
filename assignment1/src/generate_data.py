@@ -97,7 +97,7 @@ def main():
     checks=validate(clean_c,clean_p,final)
     checks.update({"synthetic_dataset":True,"seed":SEED,"raw_customers_count":len(raw_c),"raw_products_count":len(raw_p),
         "raw_orders_count":len(raw_o),"duplicate_customer_rows_removed":dup_c,"duplicate_product_rows_removed":dup_p,
-        "duplicate_order_rows_removed":dup_o,"customer_category_variants_normalized":2,"missing_customer_segments_filled_unknown":1,
+        "duplicate_order_rows_removed":dup_o,"customer_segment_variants_normalized":1,"customer_campus_zone_variants_normalized":1,"missing_customer_segments_filled_unknown":1,
         "product_category_aliases_normalized":1,"invalid_product_prices_corrected_from_catalogue_seed":price_fixes,
         "invalid_dates_excluded":bad_dates,"broken_customer_orders_excluded":bad_refs,"invalid_order_lines_removed":bad_lines,
         "orders_removed_after_all_lines_invalid":empty_orders,"channel_case_variants_normalized":channel_fixes,

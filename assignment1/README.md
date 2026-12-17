@@ -25,9 +25,9 @@ Requires Python 3.10+ and MongoDB 7.0+ (mongoimport, mongosh). From repository r
 
     python assignment1/src/generate_data.py
     python assignment1/src/analyse_data.py
-    mongoimport --db bdma_a1 --collection customers --file assignment1/data/customers.json --jsonArray
-    mongoimport --db bdma_a1 --collection products --file assignment1/data/products.json --jsonArray
-    mongoimport --db bdma_a1 --collection orders --file assignment1/data/orders.json --jsonArray
+    mongoimport --drop --db bdma_a1 --collection customers --file assignment1/data/customers.json --jsonArray
+    mongoimport --drop --db bdma_a1 --collection products --file assignment1/data/products.json --jsonArray
+    mongoimport --drop --db bdma_a1 --collection orders --file assignment1/data/orders.json --jsonArray
     mongosh "mongodb://localhost:27017/bdma_a1" assignment1/mongosh/assignment1.js
 
 Use your own Atlas connection string locally if required; never commit credentials.

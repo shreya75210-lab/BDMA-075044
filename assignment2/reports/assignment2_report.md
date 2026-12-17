@@ -82,6 +82,13 @@ Fourteen constructors met the overall threshold.
 | Sauber | 161 | 32 | 19.88% |
 | Aston Martin | 271 | 45 | 16.61% |
 | Williams | 506 | 78 | 15.42% |
+| Haas | 470 | 72 | 15.32% |
+| McLaren | 504 | 68 | 13.49% |
+| Alfa Romeo | 208 | 26 | 12.50% |
+| AlphaTauri | 163 | 20 | 12.27% |
+| Alpine | 272 | 33 | 12.13% |
+| Red Bull | 510 | 61 | 11.96% |
+| Force India | 161 | 19 | 11.80% |
 | Ferrari | 507 | 56 | 11.05% |
 | Mercedes | 512 | 31 | **6.05%** |
 

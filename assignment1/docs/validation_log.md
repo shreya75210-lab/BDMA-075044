@@ -5,7 +5,8 @@ The generator contains controlled, documented quality cases so the cleaning proc
 | Issue introduced in raw data | Cleaning action | Recorded evidence |
 |---|---|---|
 | Duplicate customer, product and order records | Keep the first record for each business identifier | One duplicate removed from each collection |
-| Customer segment spelling variant | Normalise “Post graduate” to “Postgraduate” | Two customer category variants normalised in total |
+| Customer segment spelling variant | Normalise “Post graduate” to “Postgraduate” | One segment value normalised |
+| Customer campus-zone variant | Normalise “northern” to “North” | One campus-zone value normalised |
 | Missing customer segment | Fill explicit “Unknown” label | One value filled |
 | Product category alias | Normalise “Econ” to “Economics” | One alias normalised |
 | Invalid product price | Restore canonical seeded catalogue price for that product ID | One price corrected |
@@ -22,6 +23,6 @@ The generator contains controlled, documented quality cases so the cleaning proc
 | Products | 16 | 15 |
 | Orders | 301 | 297 |
 
-The generator's validation JSON reports zero remaining duplicate keys, missing required order fields, broken customer/product references, invalid quantities/prices and order-total mismatches. MongoDB-side checks are separately executed through the GitHub Actions workflow and recorded in outputs/mongosh_results.txt.
+The generator's validation JSON reports zero remaining duplicate keys, missing required order fields, broken customer/product references, invalid quantities/prices and order-total mismatches. It records the segment and campus-zone normalisations as separate counts. MongoDB-side checks are separately executed through the GitHub Actions workflow and recorded in outputs/mongosh_results.txt.
 
 Do not claim MongoDB validation until the workflow transcript exists and has passed.
