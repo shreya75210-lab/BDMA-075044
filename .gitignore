@@ -7,7 +7,3 @@ __pycache__/
 *.py[cod]
 .DS_Store
 node_modules/
-assignment2/data/Online Retail.xlsx
-assignment2/data/online_retail.csv
-assignment2/data/retail_lines.jsonl
-assignment2/data/retail_lines_clean.csv
