@@ -7,7 +7,7 @@
 This public repository contains the two individual BDMA submissions.
 
 - [Assignment 1 — MongoDB Basics & Data Preparation](assignment1/README.md): campus-bookstore document model, reproducible synthetic dataset, documented cleaning cases and MongoDB queries.
-- [Assignment 2 — Formula 1 Performance Analysis](assignment2/README.md): same F1DB 2015–2026 dataset and nine collections used in the reference assignment, with original qualifying-to-race and pit-stop service-efficiency pipelines.
+- [Assignment 2 — Formula 1 Constructor Performance Analysis](assignment2/README.md): F1DB 2015–2026 dataset with constructor reliability and leading-driver points-concentration analyses, implemented through original MongoDB aggregation pipelines.
 
 ## Reproducibility
 

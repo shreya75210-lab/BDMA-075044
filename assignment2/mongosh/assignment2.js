@@ -115,7 +115,7 @@ const seasonalReliability = [
   }},
   {$setWindowFields: {
     partitionBy: "$_id.season",
-    sortBy: {dnfRatePct: -1, starts: -1, "_id.constructor": 1},
+    sortBy: {dnfRatePct: -1},
     output: {seasonReliabilityRank: {$rank: {}}}
   }},
   {$lookup: {

@@ -24,7 +24,7 @@ All three analyses use the shared F1DB 2015–2026 dataset in the `F1_analytics_
 2. `$project` creates status flags before aggregation.
 3. `$group` calculates constructor-season counts and status totals.
 4. A minimum of 20 actual starts is applied before calculating the rate.
-5. `$setWindowFields` with `$rank` ranks constructors within each season by DNF rate and start volume.
+5. `$setWindowFields` with `$rank` ranks constructors within each season by DNF rate; the final display uses start volume and constructor name to order ties.
 6. A correlated `$lookup` adds constructor names.
 
 ### BP2 Q1 — Leading-driver points concentration
