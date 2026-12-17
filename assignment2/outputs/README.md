@@ -1,7 +1,7 @@
 # Assignment 2 Outputs
 
-Run `assignment2/src/prepare_data.py` and `assignment2/mongosh/assignment2.js` against the downloaded UCI source data before adding results.
+- quality_report.json: actual deterministic cleaning and validation counts.
+- analysis_results.json: customer, product, category and monthly metrics independently calculated from generated clean data.
+- mongosh_results.txt: MongoDB 7.0 query output from the GitHub Actions integration run.
 
-Include the generated `quality_report.json`, real MongoDB pipeline outputs for BP1/BP2, and screenshots from your own MongoDB execution under `screenshots/`. Do not substitute invented or unexecuted values.
-
-The preparation script was smoke-tested on a tiny disposable fixture to check file conversion and transformation logic. The fixture and its outputs were removed. No full-source result is claimed until the original UCI workbook is downloaded and processed.
+The MongoDB result transcript and independent Python summaries should reconcile on imported record count and total sales value.
