@@ -1,0 +1,215 @@
+{
+  "query_id": "BP1_Q1_driver_qualifying_to_race",
+  "collection": "qualifying_results",
+  "business_problem": "Qualifying-to-Race Performance",
+  "pipeline": [
+    {
+      "$match": {
+        "positionNumber": {
+          "$gt": 0
+        },
+        "driverId": {
+          "$type": "string"
+        },
+        "raceId": {
+          "$type": "number"
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "race_results",
+        "let": {
+          "raceKey": "$raceId",
+          "driverKey": "$driverId"
+        },
+        "pipeline": [
+          {
+            "$match": {
+              "$expr": {
+                "$and": [
+                  {
+                    "$eq": [
+                      "$raceId",
+                      "$$raceKey"
+                    ]
+                  },
+                  {
+                    "$eq": [
+                      "$driverId",
+                      "$$driverKey"
+                    ]
+                  },
+                  {
+                    "$gt": [
+                      "$positionNumber",
+                      0
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "$project": {
+              "_id": 0,
+              "raceId": 1,
+              "driverId": 1,
+              "constructorId": 1,
+              "positionNumber": 1,
+              "points": 1
+            }
+          }
+        ],
+        "as": "race"
+      }
+    },
+    {
+      "$unwind": "$race"
+    },
+    {
+      "$project": {
+        "driverId": "$driverId",
+        "constructorId": "$race.constructorId",
+        "qualifyingPosition": "$positionNumber",
+        "finishPosition": "$race.positionNumber",
+        "positionsGained": {
+          "$subtract": [
+            "$positionNumber",
+            "$race.positionNumber"
+          ]
+        },
+        "gpPoints": {
+          "$ifNull": [
+            "$race.points",
+            0
+          ]
+        },
+        "isPodium": {
+          "$lte": [
+            "$race.positionNumber",
+            3
+          ]
+        }
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "driverId": "$driverId",
+          "constructorId": "$constructorId"
+        },
+        "classifiedFinishes": {
+          "$sum": 1
+        },
+        "avgQualifyingPosition": {
+          "$avg": "$qualifyingPosition"
+        },
+        "avgFinishPosition": {
+          "$avg": "$finishPosition"
+        },
+        "avgPositionsGained": {
+          "$avg": "$positionsGained"
+        },
+        "podiumFinishes": {
+          "$sum": {
+            "$cond": [
+              "$isPodium",
+              1,
+              0
+            ]
+          }
+        },
+        "gpPoints": {
+          "$sum": "$gpPoints"
+        }
+      }
+    },
+    {
+      "$match": {
+        "classifiedFinishes": {
+          "$gte": 10
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "drivers",
+        "localField": "_id.driverId",
+        "foreignField": "id",
+        "as": "driver"
+      }
+    },
+    {
+      "$lookup": {
+        "from": "constructors",
+        "localField": "_id.constructorId",
+        "foreignField": "id",
+        "as": "constructor"
+      }
+    },
+    {
+      "$unwind": "$driver"
+    },
+    {
+      "$unwind": "$constructor"
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "driverId": "$_id.driverId",
+        "driverName": "$driver.name",
+        "constructorId": "$_id.constructorId",
+        "constructorName": "$constructor.name",
+        "classifiedFinishes": 1,
+        "avgQualifyingPosition": {
+          "$round": [
+            "$avgQualifyingPosition",
+            2
+          ]
+        },
+        "avgFinishPosition": {
+          "$round": [
+            "$avgFinishPosition",
+            2
+          ]
+        },
+        "avgPositionsGained": {
+          "$round": [
+            "$avgPositionsGained",
+            2
+          ]
+        },
+        "podiumFinishes": 1,
+        "podiumRatePct": {
+          "$round": [
+            {
+              "$multiply": [
+                {
+                  "$divide": [
+                    "$podiumFinishes",
+                    "$classifiedFinishes"
+                  ]
+                },
+                100
+              ]
+            },
+            2
+          ]
+        },
+        "gpPoints": {
+          "$round": [
+            "$gpPoints",
+            1
+          ]
+        }
+      }
+    },
+    {
+      "$sort": {
+        "avgPositionsGained": -1,
+        "classifiedFinishes": -1
+      }
+    }
+  ]
+}
