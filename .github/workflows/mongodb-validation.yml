@@ -17,6 +17,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: bdma-mongodb-validation
+  cancel-in-progress: false
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -48,15 +51,23 @@ jobs:
       - name: Run Assignment 1 MongoDB queries
         run: |
           set -o pipefail
-          docker run --rm --network host -v "$GITHUB_WORKSPACE:/work" -w /work mongo:7.0             mongosh --quiet "mongodb://127.0.0.1:27017/bdma_a1" assignment1/mongosh/assignment1.js             | tee assignment1/outputs/mongosh_results.txt
+          docker run --rm --network host -v "$GITHUB_WORKSPACE:/work" -w /work mongo:7.0 \
+            mongosh --quiet "mongodb://127.0.0.1:27017/bdma_a1" assignment1/mongosh/assignment1.js \
+            | tee assignment1/outputs/mongosh_results.txt
       - name: Run Assignment 2 MongoDB queries
         run: |
           set -o pipefail
-          docker run --rm --network host -v "$GITHUB_WORKSPACE:/work" -w /work mongo:7.0             mongosh --quiet "mongodb://127.0.0.1:27017/bdma_a2" assignment2/mongosh/assignment2.js             | tee assignment2/outputs/mongosh_results.txt
+          docker run --rm --network host -v "$GITHUB_WORKSPACE:/work" -w /work mongo:7.0 \
+            mongosh --quiet "mongodb://127.0.0.1:27017/bdma_a2" assignment2/mongosh/assignment2.js \
+            | tee assignment2/outputs/mongosh_results.txt
       - name: Commit generated datasets and actual query outputs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assignment1/data/*.json assignment1/outputs/*.json assignment1/outputs/mongosh_results.txt
           git add assignment2/data/*.json assignment2/data/*.jsonl assignment2/data/*.csv assignment2/outputs/*.json assignment2/outputs/mongosh_results.txt
-          git diff --cached --quiet || (git commit -m "Add generated datasets and MongoDB execution evidence" && git push)
+          git diff --cached --quiet || (
+            git commit -m "Add generated datasets and MongoDB execution evidence"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          )
